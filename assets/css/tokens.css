@@ -1,0 +1,186 @@
+/* ==========================================================================
+   DESIGN TOKENS — the one place to change colours, fonts and corner radius.
+   Every other style reads from these variables.
+
+   --paper / --surface / --inset   page, card and inset backgrounds
+   --ink / --ink-2 / --ink-3       text: main, secondary, muted
+   --accent                        links and highlights
+   --blue --coral --butter --mint  brand colours (hero card, project cards)
+   --pc  --pc-on  --pc-wash  --pc-ink   the current page's accent colour
+   Light theme first, then dark theme (system setting, then the toggle).
+   ========================================================================== */
+
+:root {
+  --ok: #2f7a4b;
+  --ok-wash: #e3f1e7;
+  --bad: #b4352a;
+  --bad-wash: #f8e4e1;
+  --violet: #6553b5;
+  --violet-wash: #ece8f8;
+  --font-sans:
+    "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono:
+    "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --r-s: 6px;
+  --r-m: 10px;
+  --r-l: 16px;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  color-scheme: light;
+  --paper: #f4f2ee;
+  --surface: #ffffff;
+  --inset: #ece9e3;
+  --ink: #15131c;
+  --ink-2: #4d4a57;
+  --ink-3: #8a8794;
+  --line: #e1ddd5;
+  --line-2: #c9c4bb;
+  --accent: #3d36e6;
+  --accent-ink: #2e27c8;
+  --wash: #e6e5fe;
+  --inverse: #17132e;
+  --on-inverse: #f4f2ee;
+  --blue: #3d36e6;
+  --coral: #ff6a4d;
+  --butter: #ffe27a;
+  --mint: #86e3bf;
+  --plum: #17132e;
+  --font-display:
+    "Bricolage Grotesque", "Geist", ui-sans-serif, system-ui, sans-serif;
+  --pc: var(--blue);
+  --pc-on: #f7f5ff;
+  --pc-wash: #e6e5fe;
+  --pc-ink: #2e27c8;
+  --font-hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ok: #6cc28d;
+    --ok-wash: #17291e;
+    --bad: #f0806f;
+    --bad-wash: #33191a;
+    --violet: #a797f0;
+    --violet-wash: #231f38;
+    color-scheme: dark;
+    --paper: #0e0d13;
+    --surface: #17161e;
+    --inset: #1f1e28;
+    --ink: #f2f0f7;
+    --ink-2: #b5b2bf;
+    --ink-3: #7f7c89;
+    --line: #2a2834;
+    --line-2: #3b3946;
+    --accent: #8f89ff;
+    --accent-ink: #aba6ff;
+    --wash: #221f47;
+    --inverse: #1b1740;
+    --on-inverse: #f2f0f7;
+    --pc-wash: #221f47;
+    --pc-ink: #aba6ff;
+  }
+}
+
+:root[data-theme="dark"] {
+  --ok: #6cc28d;
+  --ok-wash: #17291e;
+  --bad: #f0806f;
+  --bad-wash: #33191a;
+  --violet: #a797f0;
+  --violet-wash: #231f38;
+  color-scheme: dark;
+  --paper: #0e0d13;
+  --surface: #17161e;
+  --inset: #1f1e28;
+  --ink: #f2f0f7;
+  --ink-2: #b5b2bf;
+  --ink-3: #7f7c89;
+  --line: #2a2834;
+  --line-2: #3b3946;
+  --accent: #8f89ff;
+  --accent-ink: #aba6ff;
+  --wash: #221f47;
+  --inverse: #1b1740;
+  --on-inverse: #f2f0f7;
+  --pc-wash: #221f47;
+  --pc-ink: #aba6ff;
+}
+
+[data-view="work-auction"] {
+  --pc: var(--coral);
+  --pc-on: #1c0d08;
+  --pc-wash: #ffe4dd;
+  --pc-ink: #c8381b;
+}
+
+[data-view="work-svastha"] {
+  --pc: var(--mint);
+  --pc-on: #0b2a1f;
+  --pc-wash: #ddf6ec;
+  --pc-ink: #127454;
+}
+
+[data-view="about"] {
+  --pc: var(--butter);
+  --pc-on: #221b05;
+  --pc-wash: #fff6d4;
+  --pc-ink: #8a6a00;
+}
+
+:root[data-theme="dark"] [data-view="work-auction"] {
+  --pc-wash: #3a1d16;
+  --pc-ink: #ff8d74;
+}
+
+:root[data-theme="dark"] [data-view="work-svastha"] {
+  --pc-wash: #123026;
+  --pc-ink: #86e3bf;
+}
+
+:root[data-theme="dark"] [data-view="about"] {
+  --pc-wash: #33290b;
+  --pc-ink: #ffe27a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-view="work-auction"] {
+    --pc-wash: #3a1d16;
+    --pc-ink: #ff8d74;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-view="work-svastha"] {
+    --pc-wash: #123026;
+    --pc-ink: #86e3bf;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-view="about"] {
+    --pc-wash: #33290b;
+    --pc-ink: #ffe27a;
+  }
+}
+
+[data-view="work-file-share"] .band {
+  --pc-on: #f7f5ff;
+}
+
+[data-view="work-hobbyme"] {
+  --pc: #0e9f98;
+  --pc-on: #f2fffd;
+  --pc-wash: #ddf5f3;
+  --pc-ink: #0b7a74;
+}
+
+:root[data-theme="dark"] [data-view="work-hobbyme"] {
+  --pc-wash: #10302e;
+  --pc-ink: #5fd6ce;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-view="work-hobbyme"] {
+    --pc-wash: #10302e;
+    --pc-ink: #5fd6ce;
+  }
+}
