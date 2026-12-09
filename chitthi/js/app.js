@@ -502,7 +502,11 @@
     sendBtn.disabled = true;
 
     const payload = {message:text, contact:c.label, _subject:'🕊️ A new chitthi from your portfolio', _template:'table', _captcha:'false'};
-    if (c.email) payload.email = c.email;      // lets you hit Reply in Gmail
+    if (c.email){
+      payload.email = c.email;                // lets you hit Reply in Gmail
+      const auto = window.CHITTHI_CONFIG && window.CHITTHI_CONFIG.autoReply;
+      if (auto) payload._autoresponse = auto;  // a warm automatic thank-you to the sender
+    }
     const request = Promise.race([
       fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json', 'Accept':'application/json'}, body:JSON.stringify(payload)})
         .then(r => r.json()).then(j => String(j.success) === 'true' ? true : Promise.reject(j)),
