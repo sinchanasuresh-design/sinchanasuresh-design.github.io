@@ -2,7 +2,7 @@
 (() => {
   /* Letters go to this inbox through FormSubmit.
      The very first letter sends you an activation email: click the link in it once. */
-  const TO = (window.CHITTHI_CONFIG && window.CHITTHI_CONFIG.email) || 'sinchanasuresh417@gmail.com';
+  const TO = (window.CHITTHI_CONFIG && window.CHITTHI_CONFIG.email) || 'hello.sinchanadesigns@gmail.com';
   const ENDPOINT = 'https://formsubmit.co/ajax/' + TO;
 
   const $ = s => document.querySelector(s);
@@ -502,14 +502,15 @@
     sendBtn.disabled = true;
 
     const payload = {message:text, contact:c.label, _subject:'🕊️ A new chitthi from your portfolio', _template:'table', _captcha:'false'};
-    if (c.email){
-      payload.email = c.email;                // lets you hit Reply in Gmail
-      const auto = window.CHITTHI_CONFIG && window.CHITTHI_CONFIG.autoReply;
-      if (auto) payload._autoresponse = auto;  // a warm automatic thank-you to the sender
-    }
+    if (c.email) payload.email = c.email;      // lets you hit Reply in Gmail
+    // With the Google Apps Script mailer set up (js/config.js → appsScriptUrl), it sends you the letter
+    // and the visitor their secret chit. Without it, FormSubmit delivers the letter only.
+    const MAILER = window.CHITTHI_CONFIG && window.CHITTHI_CONFIG.appsScriptUrl;
+    const post = MAILER
+      ? fetch(MAILER, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({message:text, contact:c.label, email:c.email || '', _honey:''})})
+      : fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json', 'Accept':'application/json'}, body:JSON.stringify(payload)});
     const request = Promise.race([
-      fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json', 'Accept':'application/json'}, body:JSON.stringify(payload)})
-        .then(r => r.json()).then(j => String(j.success) === 'true' ? true : Promise.reject(j)),
+      post.then(r => r.json()).then(j => String(j.success) === 'true' ? true : Promise.reject(j)),
       sleep(20000).then(() => Promise.reject('timeout'))
     ]).then(() => true, () => false);
 
