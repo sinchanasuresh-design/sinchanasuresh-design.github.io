@@ -1,0 +1,43 @@
+{
+  "marquee": [
+    "Risk & compliance",
+    "Auction mechanics",
+    "Procure-to-pay",
+    "GST e-invoicing",
+    "Specialty insurance",
+    "Multi-tenant SaaS",
+    "Health & accessibility"
+  ],
+  "domains": [
+    "Risk assessment & document verification",
+    "Auction & bidding mechanics",
+    "Procure-to-pay & supply chain",
+    "GST e-invoicing & reconciliation",
+    "Specialty insurance",
+    "Multi-tenant SaaS",
+    "Consumer health & accessibility",
+    "Edtech"
+  ],
+  "alsoWorkedOn": [
+    {
+      "tag": "P2P",
+      "title": "Procure-to-pay platform",
+      "text": "Multi-tenant procurement aggregation: purchase orders, shipping notices, goods receipts, three-way matching, GST e-invoicing. The densest domain I've worked in."
+    },
+    {
+      "tag": "INS",
+      "title": "Specialty insurance platform",
+      "text": "Supported a senior designer, designing assigned mobile and desktop screens for an insurer expanding beyond jewellery."
+    },
+    {
+      "tag": "EDU",
+      "title": "Edtech learning guide",
+      "text": "Worked on introducing a learning guide feature for teachers."
+    },
+    {
+      "tag": "WEB",
+      "title": "Sakha Global website",
+      "text": "In-house revamp of the company website."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Sinchana S",
+  "role": "Product designer",
+  "location": "Bengaluru",
+  "country": "IN",
+  "employer": "Sakha Global",
+  "siteUrl": "https://sinchanasuresh-design.github.io",
+  "defaultDescription": "Sinchana S is a product designer in Bengaluru who designs forms, tables, uploads and approval flows inside B2B products.",
+  "themeColor": "#3D36E6",
+  "contact": {
+    "email": "sinchanasuresh417@gmail.com",
+    "linkedin": "https://linkedin.com/in/sinchana-s-suresh",
+    "behance": "https://www.behance.net/sinchana"
+  },
+  "nav": [
+    { "label": "Work", "href": "/", "key": "home" },
+    { "label": "About", "href": "/about/", "key": "about" }
+  ],
+  "footer": {
+    "eyebrow": "Contact",
+    "hand": "say hi, I reply :)",
+    "lead": "Working on something with a lot of rules?",
+    "highlight": "Let's talk.",
+    "copyright": "© 2026 Sinchana S · Bengaluru",
+    "ndaNote": "Client work shown as NDA-safe rebuilds with invented data"
+  }
+}

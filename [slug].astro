@@ -1,0 +1,22 @@
+---
+/* Builds one page per file in src/content/work/: file-share.md → /work/file-share/ */
+import { getCollection, render } from 'astro:content';
+import fs from 'node:fs';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const work = await getCollection('work');
+  return work.map(entry => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+// its own share picture if public/og/<name>.jpg exists, otherwise the site's default
+const image = fs.existsSync(`public/og/${entry.id}.jpg`) ? `/og/${entry.id}.jpg` : undefined;
+---
+<Base title={entry.data.pageTitle} description={entry.data.description} view={`work-${entry.id}`} image={image}>
+  <Content />
+</Base>
+
+<script>
+  import '../../islands/case-studies';
+</script>

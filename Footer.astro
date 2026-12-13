@@ -1,0 +1,24 @@
+---
+/* Contact footer on every page. Text and links come from src/data/site.json. */
+import SITE from '../data/site.json';
+const { contact: c, footer: f } = SITE;
+const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
+---
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="mono" style="opacity:.6;margin-bottom:18px">{f.eyebrow}</div>
+        <span class="hand hand-foot">{f.hand}</span>
+        <p class="big">{f.lead} <em class="hl">{f.highlight}</em></p>
+      </div>
+      <div class="foot-links">
+        <a href={`mailto:${c.email}`}><span>{c.email}</span><span class="mono">Email</span></a>
+        <a href={c.linkedin} target="_blank" rel="noopener"><span>{bare(c.linkedin)}</span><span class="mono">LinkedIn ↗</span></a>
+        <a href={c.behance} target="_blank" rel="noopener"><span>{bare(c.behance)}</span><span class="mono">Behance ↗</span></a>
+        <div id="resumeRow"><span>Résumé</span><span class="mono">On request</span></div>
+      </div>
+    </div>
+    <div class="foot-base"><span>{f.copyright}</span><span>{f.ndaNote}</span></div>
+  </div>
+</footer>

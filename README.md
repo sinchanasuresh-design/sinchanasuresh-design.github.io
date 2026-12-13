@@ -1,69 +1,72 @@
 # Sinchana S — Portfolio
 
 Personal portfolio of Sinchana S, product designer in Bengaluru.
-Plain HTML, CSS and JavaScript: **no build step, no framework, no dependencies.**
+Live at **https://sinchanasuresh-design.github.io**
 
-## Preview locally
+Built with [Astro](https://astro.build): each page is plain HTML at build time, with small
+scripts only where something is interactive. It is free to host on GitHub Pages.
 
-```bash
-cd sinchana-portfolio
-python3 -m http.server 8000
-# open http://localhost:8000
-```
-(Or open `index.html` directly in a browser.)
+## How publishing works
 
-## Publish on GitHub Pages
+Every time a change lands on the `main` branch, GitHub builds the site and publishes it
+(see the **Actions** tab). Nothing to run on your computer.
 
-1. Create a new repository on GitHub and upload everything in this folder (or `git push`).
-2. In the repository: **Settings → Pages → Source: Deploy from a branch → `main` / root**.
-3. Your site appears at `https://<your-username>.github.io/<repo-name>/` in a minute or two.
+**One-time setup:** repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+## Common changes
+
+| I want to…                                         | Edit                                                                |
+| -------------------------------------------------- | ------------------------------------------------------------------- |
+| Add a painting or sketch                           | `src/content/art.js` + images in `public/assets/images/art/`        |
+| Add or reorder a project card                      | `src/content/projects.js`                                           |
+| Add a full case study                              | copy `src/pages/work/_template.astro` (instructions inside)         |
+| Change what the voice guide says                   | `src/content/voice.js`                                              |
+| Turn the voice guide off, or add a résumé download | `src/content/settings.js`                                           |
+| Change colours or fonts                            | `src/styles/tokens.css`                                             |
+| Change text on a page                              | the page in `src/pages/` (search for the sentence)                  |
+| Swap a photo                                       | replace the file in `public/assets/images/profile/` (keep the name) |
+
+Step-by-step guides: **[docs/ADDING-CONTENT.md](docs/ADDING-CONTENT.md)**.
 
 ## Folder structure
 
 ```
-sinchana-portfolio/
-├── index.html                  ← all page text: home, 4 case studies, about
-├── content/                    ← EDIT THESE to add work (no code needed)
-│   ├── projects.js             ← project cards on the home page
-│   └── art.js                  ← sketchbook: dice + collection wall
-├── assets/
-│   ├── css/
-│   │   ├── tokens.css          ← colours, fonts, radius (change the look here)
-│   │   └── styles.css          ← layout and components
-│   ├── js/
-│   │   ├── render.js           ← builds cards, dice and gallery from content/
-│   │   └── main.js             ← navigation, theme, demos, animations
-│   └── images/
-│       ├── brand/              ← "S" watermark
-│       ├── profile/            ← your photos
-│       ├── art/  (+ thumbs/)   ← artworks
-│       └── projects/<name>/    ← screenshots per project
-├── templates/
-│   └── case-study.html         ← copy this to start a new case study
-└── docs/
-    └── ADDING-CONTENT.md       ← step-by-step guides
+├── src/
+│   ├── pages/                  ← one file per page (address = file path)
+│   │   ├── index.astro         ← home            /
+│   │   ├── about.astro         ← about           /about/
+│   │   ├── 404.astro           ← "page not found"
+│   │   └── work/               ← case studies    /work/<name>/
+│   │       └── _template.astro ← copy to start a new one
+│   ├── content/                ← EDIT THESE to add work (no code needed)
+│   │   ├── projects.js  art.js  voice.js  settings.js
+│   ├── layouts/Base.astro      ← shared frame: head, top bar, footer, SEO tags
+│   ├── components/             ← project cards, footer
+│   ├── scripts/                ← interactive parts (one file per page + site.js + voice.js)
+│   └── styles/                 ← tokens.css (look), styles.css (layout), voice.css
+├── public/                     ← copied as-is: images, icons, robots.txt, sw.js (offline)
+├── tests/                      ← automated checks (npm test)
+└── .github/workflows/          ← publish + test on GitHub
 ```
 
-## Common changes
+## Working on your computer (optional)
 
-| I want to… | Edit |
-|---|---|
-| Add a painting or sketch | `content/art.js` + images in `assets/images/art/` |
-| Add a project card | `content/projects.js` |
-| Add a full case study | copy `templates/case-study.html` into `index.html` |
-| Change colours or fonts | `assets/css/tokens.css` |
-| Change text on any page | `index.html` (search for the sentence) |
-| Swap a photo | replace the file in `assets/images/profile/` (keep the name) |
+Needs [Node.js](https://nodejs.org) 22 or newer.
 
-See **[docs/ADDING-CONTENT.md](docs/ADDING-CONTENT.md)** for step-by-step instructions.
+```bash
+npm install
+npm run dev        # live preview at http://localhost:4321
+npm run build      # makes the final site in dist/
+npm test           # runs the automated checks
+```
 
-## Screen sizes
+## What's built in
 
-Tested at 320, 360, 375, 414, 600, 768, 834, 1024, 1180, 1280, 1440, 1920 and 2560 px wide,
-in light and dark mode. Breakpoints used in `styles.css`: 420, 480, 560, 640, 760, 860, 960, 1800, 2400 px.
+- **Speed:** pages are static HTML; images load lazily; the watermark and artwork load when needed.
+- **Search and sharing:** a title, description and preview image on every page, plus a sitemap and robots.txt.
+- **Works offline:** after one visit the site opens without internet, and it can be installed as an app.
+- **Accessibility:** keyboard-friendly, honours reduced motion, checked with axe on every page.
+- **Voice guide:** uses the visitor's own browser voice (free, no keys, no audio files). Labelled as a computer voice.
+- **Old links** like `/#work-auction` still open the right page.
 
-## Notes
-
-- Client work is shown as NDA-safe rebuilds with invented names and data.
-- Phone mockups are 375×812 screens (750×1624 @2×) with the device frame built into the image.
-- Use `.webp` for images to keep the site fast.
+Client work is shown as NDA-safe rebuilds with invented names and data.

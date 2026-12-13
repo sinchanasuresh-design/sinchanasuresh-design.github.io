@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import ABOUT from '../data/about.json';
+---
+<Base title="About" description="About Sinchana S: UX/UI designer at Sakha Global since September 2024, computer science graduate, and someone who sketches and paints to feel calm." view="about" image="/og/about.jpg">
+<section class="view active" data-view="about" data-title="About" id="v-about">
+  <div class="wrap cs-head"><div class="band about-band">
+    <div class="about-intro">
+      <span class="eyebrow mono">About</span>
+      <h1 class="h1">Hi again. Here's a little more about me.</h1>
+      <p class="lead about-lead">Design is my passion, and once you start looking, you see it everywhere. I'm curious about why things work the way they do, and I love solving problems through design.</p>
+      <div class="about-actions">
+        <a class="btn" href="mailto:sinchanasuresh417@gmail.com">Email me <span aria-hidden="true">→</span></a>
+        <a class="btn ghost about-ghost" href="https://linkedin.com/in/sinchana-s-suresh" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <figure class="polaroid about-photo"><span class="tape tape-2" aria-hidden="true"></span><img loading="lazy" src="/assets/images/profile/red.jpg" alt="Sinchana in a red dress, smiling" width="720" height="958"><figcaption class="hand">off duty</figcaption></figure>
+  </div></div>
+
+  <div class="wrap about-wrap">
+    <div class="story">
+      <div class="story-row">
+        <div class="story-label"><span class="mono">01</span><span class="hand">What I do now</span></div>
+        <p>I'm a UX/UI designer at Sakha Global in Bengaluru, where I've worked since September 2024. Most of my work has been on products where the rules come from somewhere else: a compliance process, an auction format, a tax regime. I enjoy turning those rules into screens people can actually use.</p>
+      </div>
+      <div class="story-row">
+        <div class="story-label"><span class="mono">02</span><span class="hand">Where I come from</span></div>
+        <p>I studied computer science and spent six months as a software engineering intern before moving into design. So I read API responses and ask what data actually exists before I design screens that depend on it.</p>
+      </div>
+      <div class="story-row">
+        <div class="story-label"><span class="mono">03</span><span class="hand">How I work</span></div>
+        <p>I'm usually the only designer on a project. That has taught me to be honest about what I know, what I assumed and what I got wrong. It's why my case studies end with lists of my own mistakes.</p>
+      </div>
+      <div class="story-row story-goal">
+        <div class="story-label"><span class="mono">04</span><span class="hand">What I'm looking for</span></div>
+        <p>I want to grow with a product over the long run: own problems end to end, learn from the people who use it, and help build something that genuinely changes how they live and work.</p>
+      </div>
+    </div>
+
+    <section class="artbox" id="artbox" aria-labelledby="art-h">
+      <div class="art-head">
+        <span class="mono art-eyebrow">Off the clock</span>
+        <h2 class="h2" id="art-h">My sketchbook</h2>
+        <p class="art-intro">I'm not an artist, but I love to sketch and paint. It makes me feel calm. Roll the dice to see a piece, or browse the whole collection.</p>
+      </div>
+
+      <div class="art-stage">
+        <div class="dice-col">
+          <button class="dice-btn" id="diceBtn" type="button" aria-label="Roll the dice to show a random artwork">
+            <span class="dice-scene"><span class="dice" id="dice">
+              <span class="face f-front"></span><span class="face f-back"></span><span class="face f-right"></span>
+              <span class="face f-left"></span><span class="face f-top"></span><span class="face f-bottom"></span>
+            </span></span>
+          </button>
+          <span class="dice-shadow" aria-hidden="true"></span>
+          <button class="btn roll-btn" id="rollBtn" type="button">Roll the dice <span aria-hidden="true">⚄</span></button>
+          <span class="hand dice-note" aria-hidden="true">go on, give it a roll!</span>
+        </div>
+        <figure class="art-now" id="artNow" aria-live="polite">
+          <button class="art-frame" id="artNowBtn" type="button" aria-label="Open this artwork larger"><img loading="lazy" id="artNowImg" src="" alt=""></button>
+          <figcaption><span class="art-title" id="artNowTitle"></span><span class="art-medium" id="artNowMedium"></span><span class="mono art-count" id="artCount"></span></figcaption>
+        </figure>
+      </div>
+
+      <div class="art-wall-head"><h3 class="h4">The whole collection</h3><span class="mono" id="artTotal"></span></div>
+      <div class="art-wall" id="artWall"></div>
+    </section>
+
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Artwork">
+      <button class="lb-close" type="button" aria-label="Close">✕</button>
+      <button class="lb-nav lb-prev" type="button" aria-label="Previous artwork">←</button>
+      <figure class="lb-fig"><img loading="lazy" alt=""><figcaption></figcaption></figure>
+      <button class="lb-nav lb-next" type="button" aria-label="Next artwork">→</button>
+    </div>
+
+    <div class="about-cv">
+      <div>
+        <h2 class="cv-h mono">Experience</h2>
+        <dl class="cv">
+          {ABOUT.experience.map(r => <div><dt class="tnum">{r.when}</dt><dd>{r.what}{'where' in r && r.where && <span class="s">{r.where}</span>}</dd></div>)}
+        </dl>
+      </div>
+      <div>
+        <h2 class="cv-h mono">Education</h2>
+        <dl class="cv">
+          {ABOUT.education.map(r => <div><dt class="tnum">{r.when}</dt><dd>{r.what}{'where' in r && r.where && <span class="s">{r.where}</span>}</dd></div>)}
+        </dl>
+      </div>
+      <div>
+        <h2 class="cv-h mono">Certifications</h2>
+        <dl class="cv">
+          {ABOUT.certifications.map(r => <div><dt class="tnum">{r.when}</dt><dd>{r.what}{'where' in r && r.where && <span class="s">{r.where}</span>}</dd></div>)}
+        </dl>
+      </div>
+      <div>
+        <h2 class="cv-h mono">Tools</h2>
+        <div class="domains">{ABOUT.tools.map(t => <span class="tag">{t}</span>)}</div>
+      </div>
+    </div>
+  </div>
+</section>
+</Base>
+
+<script>
+  import '../islands/sketchbook-dice';
+</script>

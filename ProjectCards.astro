@@ -1,0 +1,29 @@
+---
+/* The cards in "Selected work": one per file in src/content/work/, in `order`. */
+import { getCollection } from 'astro:content';
+const work = (await getCollection('work')).sort((a, b) => a.data.order - b.data.order);
+const thumbs = import.meta.glob<string>('./thumbs/*.html', { query: '?raw', import: 'default', eager: true });
+const tpl = (name: string) => thumbs[`./thumbs/${name}.html`] ?? '';
+---
+{work.map(({ id, data: p }) => (
+  <a class={`pcard reveal c-${p.colour}`} href={`/work/${id}/`}>
+    <div class="pcard-copy"><span class="num-big" aria-hidden="true">{p.number}</span>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span class="mono" style="color:var(--accent-ink)">{p.number} · {p.label}</span>
+        <h3 class="h3">{p.cardTitle}</h3>
+        <p class="muted small" style="margin:0">{p.summary}</p>
+      </div>
+      <div>
+        <dl class="pcard-meta">
+          {p.meta.map(([k, v]) => <div><dt class="mono">{k}</dt><dd>{v}</dd></div>)}
+        </dl>
+        <div style="margin-top:20px"><span class="arrow-link">Read case study <span class="ar" aria-hidden="true">→</span></span></div>
+      </div>
+    </div>
+    <div class="thumb" aria-hidden="true">
+      {p.thumbnailTemplate
+        ? <div class="thumb-inner" set:html={tpl(p.thumbnailTemplate)} />
+        : <div class="thumb-inner real-fan">{(p.thumbnails ?? []).map((src, i) => <img src={src} alt="" class={`f${i + 1}`} width="420" height="909" sizes="(max-width: 700px) 40vw, 160px" loading="lazy" decoding="async" />)}</div>}
+    </div>
+  </a>
+))}

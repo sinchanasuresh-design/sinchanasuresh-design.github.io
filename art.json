@@ -1,0 +1,57 @@
+[
+  {
+    "id": "eagle",
+    "title": "Eagle",
+    "medium": "Pencil on paper"
+  },
+  {
+    "id": "moon-flower",
+    "title": "Moon on a stem",
+    "medium": "Ballpoint pen on ruled paper"
+  },
+  {
+    "id": "petals",
+    "title": "Walking away",
+    "medium": "Chalk and pastel on black paper"
+  },
+  {
+    "id": "wine-glass",
+    "title": "Two in a glass",
+    "medium": "Ink and marker"
+  },
+  {
+    "id": "warli",
+    "title": "Village day, Warli style",
+    "medium": "Pencil on paper"
+  },
+  {
+    "id": "rainbow-sky",
+    "title": "Rainbow night",
+    "medium": "Acrylic on paper"
+  },
+  {
+    "id": "rama",
+    "title": "Rama",
+    "medium": "Pencil on paper"
+  },
+  {
+    "id": "gestures",
+    "title": "People in motion",
+    "medium": "Pencil gesture studies"
+  },
+  {
+    "id": "two-figures",
+    "title": "Two people, one question",
+    "medium": "Pencil on dotted paper"
+  },
+  {
+    "id": "dancing-bug",
+    "title": "Little dancer",
+    "medium": "Pencil on paper"
+  },
+  {
+    "id": "notebook",
+    "title": "Hanging on",
+    "medium": "Ink and pencil"
+  }
+]

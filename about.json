@@ -1,0 +1,13 @@
+{
+  "experience": [
+    { "when": "Sep 2024 – now", "what": "UX/UI Designer", "where": "Sakha Global, Bengaluru" },
+    { "when": "Aug 2022 – Jan 2023", "what": "Associate Software Engineer Intern", "where": "Pratian Technologies · HTML, CSS, SQL" }
+  ],
+  "education": [{ "when": "2018 – 2022", "what": "BE, Computer Science", "where": "Jnanavikas Institute of Technology · CGPA 8.63 / 10" }],
+  "certifications": [
+    { "when": "2025", "what": "BCG Strategic & Experience Design Job Simulation", "where": "Forage" },
+    { "when": "2024", "what": "Google UX Design Professional Certificate" },
+    { "when": "2024", "what": "UI/UX Bootcamp", "where": "DesignBoat" }
+  ],
+  "tools": ["Figma & its ecosystem", "Notion", "Claude with MCPs"]
+}

@@ -1,0 +1,101 @@
+---
+/* The frame every page shares: <head>, top bar, footer, voice guide.
+   Each page passes its own title, description and view id. */
+import { ClientRouter } from 'astro:transitions';
+import Footer from '../components/Footer.astro';
+import SITE from '../data/site.json';
+import { config } from '../config';
+import '../styles/tokens.css';
+import '../styles/styles.css';
+import '../styles/voice.css';
+
+interface Props { title: string; description: string; view: string; image?: string | undefined }
+const { title, description, view, image } = Astro.props;
+const shareImage = image ?? '/og-image.jpg';
+const site = Astro.site ?? new URL(SITE.siteUrl);
+const canonical = new URL(Astro.url.pathname, site).href;
+const fullTitle = view === 'home' ? title : `${title} · Sinchana S`;
+const ogImage = new URL(shareImage, site).href;
+const navKey = view === 'about' ? 'about' : 'home';
+const fonts = 'https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap';
+const person = {
+  '@context': 'https://schema.org', '@type': 'Person', name: SITE.name,
+  jobTitle: SITE.role, url: site.href,
+  worksFor: { '@type': 'Organization', name: SITE.employer },
+  address: { '@type': 'PostalAddress', addressLocality: SITE.location, addressCountry: SITE.country },
+  sameAs: [SITE.contact.linkedin, SITE.contact.behance]
+};
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{fullTitle}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<meta property="og:type" content={view === 'home' || view === 'about' ? 'profile' : 'article'}>
+<meta property="og:site_name" content="Sinchana S">
+<meta property="og:title" content={fullTitle}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={ogImage}>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/images/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content={SITE.themeColor}>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href={fonts}>
+<link rel="stylesheet" href={fonts} media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href={fonts}></noscript>
+<script is:inline>
+/* before anything paints: saved colour theme, and old #links (e.g. /#work-auction) go to their new pages */
+(() => {
+  try { const t = localStorage.getItem('ss-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch { /* private mode */ }
+  const h = location.hash.slice(1);
+  if (location.pathname === '/' && /^(work-[\w-]+|about)$/.test(h)) {
+    location.replace(h === 'about' ? '/about/' : h === 'work-auction' ? '/work/bandwidth-auction/' : '/work/' + h.slice(5) + '/');
+  }
+})();
+</script>
+<script type="application/ld+json" set:html={JSON.stringify(person)} />
+{config.ENABLE_ANALYTICS && config.GOATCOUNTER_CODE && (
+  <script is:inline async data-goatcounter={`https://${config.GOATCOUNTER_CODE}.goatcounter.com/count`} src="//gc.zgo.at/count.js"></script>
+)}
+<ClientRouter fallback="swap" />
+</head>
+<body data-page={view}>
+
+<div class="watermark" aria-hidden="true" data-src="/assets/images/brand/sinch-s.webp" transition:persist="watermark"></div>
+<div class="cursor" id="cursor" aria-hidden="true" transition:persist="cursor"></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span>Sinchana S</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/" data-navkey="home" aria-current={navKey === 'home' ? 'page' : undefined}>Work</a>
+      <a href="/about/" data-navkey="about" aria-current={navKey === 'about' ? 'page' : undefined}>About</a>
+      <a class="hide-s" href="mailto:sinchanasuresh417@gmail.com">Contact</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch colour theme" title="Switch colour theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<slot />
+</main>
+
+<Footer />
+
+<div id="vg-root" transition:persist="voice-guide"></div>
+
+<script>
+  import '../scripts/site';
+  import '../voice/controller';
+</script>
+</body>
+</html>

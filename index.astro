@@ -1,0 +1,167 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCards from '../components/ProjectCards.astro';
+import HOME from '../data/home.json';
+---
+<Base title="Sinchana S \u2014 Product Designer" description="Sinchana S is a product designer in Bengaluru who designs forms, tables, uploads and approval flows inside B2B products. Case studies: File Share, a bandwidth auction, Svastha and HobbyMe." view="home">
+<section class="view active" data-view="home" data-title="Sinchana S — Product Designer" id="v-home">
+  <div class="wrap hero">
+    <div class="hero-block" id="heroBlock">
+    <div class="stickers" aria-hidden="true">
+      <span class="st st-pill" data-depth="-12">B2B</span>
+      <svg class="st st-star" data-depth="26" viewBox="0 0 100 100"><path d="M50 0 61 39 100 50 61 61 50 100 39 61 0 50 39 39Z"/></svg>
+      <span class="st st-ring" data-depth="-20"></span>
+      <span class="st st-circle" data-depth="14"></span>
+    </div>
+    <div class="hero-grid hero-me">
+      <div class="hero-copy">
+        <span class="hand hand-hello">hello there!</span>
+        <h1 class="display" aria-label="I'm Sinchana, a product designer from Bengaluru.">
+          <span class="line"><span>I'm Sinchana, a</span></span>
+          <span class="line"><span><em class="hl">product designer</em></span></span>
+          <span class="line"><span>from Bengaluru.</span></span>
+        </h1>
+        <p class="lead">I design the screens most people find boring: forms, tables, uploads and approval flows inside B2B products. Right now I'm at Sakha Global. I studied computer science first, so I always ask what data the API really sends before I draw anything.</p>
+        <div class="hero-actions">
+          <button class="btn" data-go="work-file-share">See my work <span aria-hidden="true">→</span></button>
+          <button class="btn ghost-light" data-go="about">More about me</button>
+        </div>
+        <span class="status"><i aria-hidden="true"></i>Open to product design roles</span>
+      </div>
+      <div class="me-wrap">
+        <figure class="print">
+          <img src="/assets/images/profile/polaroid.jpg" fetchpriority="high" alt="Sinchana at a conference, wearing an event lanyard" width="800" height="800">
+          <figcaption class="hand">on a conference day</figcaption>
+        </figure>
+        <span class="tape tape-1" aria-hidden="true"></span>
+        <span class="tape tape-3" aria-hidden="true"></span>
+        <span class="hand hand-me" aria-hidden="true">that's me!</span>
+        <svg class="scribble-arrow arrow-me" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 10 C 40 4, 80 18, 96 56" /><path d="M84 50 L 97 60 L 102 44" /></svg>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Domains">
+    <div class="marquee-track">
+      {HOME.marquee.map(d => <><span>{d}</span><i>✦</i></>)}
+      {HOME.marquee.map(d => <><span aria-hidden="true">{d}</span><i>✦</i></>)}
+    </div>
+  </div>
+
+  <section class="section pattern">
+    <div class="wrap">
+      <div class="pattern-grid">
+        <div class="pattern-copy">
+          <div class="eyebrow mono">The pattern I keep coming back to</div>
+          <h2 class="h1">Forms that change shape with the <span class="squiggle">rules behind them.</span></h2>
+          <p class="lead" style="color:var(--ink-2)">In risk screening, the upload form changes with the product. In auctions, the bid form changes with the bid type. I've now designed this pattern in two different industries, and I like it more every time.</p>
+          <div class="hand-note">
+            <span class="hand">go on, click a product</span>
+            <svg class="scribble-arrow arrow-try" viewBox="0 0 120 80" aria-hidden="true"><path d="M6 40 C 40 70, 80 60, 108 30" /><path d="M96 26 L 109 29 L 104 42" /></svg>
+          </div>
+        </div>
+        <div class="demo" id="demo" aria-label="Interactive example: an upload form that reconfigures per product">
+        <div class="demo-bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mono" style="color:var(--ink-3)">File Share · Upload</span>
+          <span class="count-pill" id="fieldCount">3 fields</span>
+        </div>
+        <div class="demo-body">
+          <div>
+            <div class="field-label"><span>Product</span><span class="mono">drives the form</span></div>
+            <div class="chips" id="productChips" role="group" aria-label="Product"></div>
+          </div>
+
+          <div class="step" data-f="group"><div><div class="step-inner">
+            <div class="field-label"><span><span class="step-num">1</span>Merchant group</span></div>
+            <select class="select" id="d-group" aria-label="Merchant group"><option>West region acquiring portfolio</option><option>Marketplace sellers — Q4</option><option>High-risk MCC watchlist</option></select>
+          </div></div></div>
+
+          <div class="step" data-f="scan"><div><div class="step-inner">
+            <div class="field-label"><span><span class="step-num">1</span>Scan type</span></div>
+            <div class="radio-row" id="scanRow">
+              <label class="radio"><input type="radio" name="scan" value="portfolio" id="scan-p" checked>Portfolio scan</label>
+              <label class="radio"><input type="radio" name="scan" value="ongoing" id="scan-o">Ongoing monitoring</label>
+              <label class="radio"><input type="radio" name="scan" value="both" id="scan-b">Both</label>
+            </div>
+          </div></div></div>
+
+          <div class="step" data-f="action"><div><div class="step-inner">
+            <div class="field-label"><span><span class="step-num" id="actNum">2</span>Action</span><span class="mono" id="actHint"></span></div>
+            <div class="seg" id="actSeg" role="group" aria-label="Action">
+              <button aria-pressed="true">Add</button><button aria-pressed="false">Remove</button><button aria-pressed="false">Replace</button>
+            </div>
+          </div></div></div>
+
+          <div class="step" data-f="auto"><div><div class="step-inner">
+            <div class="auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>File type is set for you: <b id="autoType">Change detection list</b></span></div>
+          </div></div></div>
+
+          <div class="step" data-f="other"><div><div class="step-inner" style="display:flex;flex-direction:column;gap:12px">
+            <div><div class="field-label"><span><span class="step-num">1</span>File type</span></div><input class="input" id="d-type" placeholder="Describe the file, e.g. chargeback export"></div>
+            <div><div class="field-label"><span>Notes</span><span class="req">REQUIRED FOR “OTHER”</span></div><textarea class="input" id="d-notes" rows="2" placeholder="What should the analyst do with this file?"></textarea></div>
+          </div></div></div>
+
+          <div class="step" data-f="file"><div><div class="step-inner">
+            <div class="field-label"><span><span class="step-num" id="fileNum">3</span>File</span><span class="mono">CSV, XLSX · 25 MB</span></div>
+            <div class="drop">Drop your merchant list here or <b>browse</b></div>
+          </div></div></div>
+        </div>
+        <div class="demo-foot"><span id="demoNote">Same three steps the users already knew, now driven by one choice.</span><span class="mono">Invented data</span></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="mono" style="color:var(--ink-3)">Selected work</div>
+        <div><h2 class="h2" style="max-width:26ch">Four projects, from enterprise workflows to consumer apps.</h2><span class="hand hand-inline">start with 01, it's my favourite</span></div>
+      </div>
+      <div class="work-list" id="workList"><ProjectCards /></div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="mono" style="color:var(--ink-3)">How I work</div>
+        <h2 class="h2" style="max-width:28ch">Habits I picked up from being the only designer in the room.</h2>
+      </div>
+      <div class="method">
+        <div class="reveal"><span class="mono" style="color:var(--ink-3)">01</span><h3 class="h4">Data model before screens</h3><p class="small muted" style="margin:0">When someone else's business rules define the shape of a form, I learn the rules first. I learned this by getting it wrong once.</p></div>
+        <div class="reveal"><span class="mono" style="color:var(--ink-3)">02</span><h3 class="h4">Two options and a recommendation</h3><p class="small muted" style="margin:0">Never three; more than two leaves a client confused. And I say which one I'd pick and why, instead of leaving the choice open.</p></div>
+        <div class="reveal"><span class="mono" style="color:var(--ink-3)">03</span><h3 class="h4">Questions between calls</h3><p class="small muted" style="margin:0">Open questions go in as Figma comments so they get answered between meetings, not a week later.</p></div>
+        <div class="reveal"><span class="mono" style="color:var(--ink-3)">04</span><h3 class="h4">Fix before presenting</h3><p class="small muted" style="margin:0">Known issues are resolved before the call, so the call is spent on decisions instead of bug reports.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="mono" style="color:var(--ink-3)">Domains</div>
+        <div style="display:flex;flex-direction:column;gap:24px">
+          <h2 class="h2" style="max-width:26ch">Industries where I've learned the vocabulary.</h2>
+          <div class="domains">
+            {HOME.domains.map(d => <span class="tag">{d}</span>)}
+          </div>
+        </div>
+      </div>
+      <div class="sec-head" style="margin-bottom:0">
+        <div class="mono" style="color:var(--ink-3)">Also worked on</div>
+        <div class="also">
+          {HOME.alsoWorkedOn.map(a => <div><span class="mono" style="color:var(--ink-3)">{a.tag}</span><div><h3 class="h4" style="font-size:17px">{a.title}</h3><p class="small muted" style="margin:4px 0 0">{a.text}</p></div></div>)}
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+</Base>
+
+<script>
+  import '../islands/file-share-demo';
+</script>

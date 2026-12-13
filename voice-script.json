@@ -1,0 +1,74 @@
+{
+  "label": "AI voice reading Sinchana's own words. Not her real voice.",
+  "tour": [
+    {
+      "id": "intro",
+      "title": "Hello",
+      "page": "home",
+      "lines": [
+        "Hi, I'm Sinchana, a product designer from Bengaluru.",
+        "I design the screens most people find boring: forms, tables, uploads and approval flows.",
+        "I studied computer science first, so I always ask what data the API really sends before I draw anything."
+      ]
+    },
+    {
+      "id": "how",
+      "title": "How I work",
+      "page": "home",
+      "lines": [
+        "Being the only designer gave me four habits: data model before screens, two options and a recommendation, questions between calls, and fixing issues before presenting."
+      ]
+    },
+    {
+      "id": "file-share",
+      "title": "File Share",
+      "page": "work-file-share",
+      "lines": [
+        "File Share merged three upload flows into one place, for a risk and compliance portal banks use every day.",
+        "My first assumption was wrong. The real model is a form that changes shape depending on the product.",
+        "Afterwards I reviewed my own work and listed twelve things I'd fix."
+      ]
+    },
+    {
+      "id": "auction",
+      "title": "Bandwidth auction",
+      "page": "work-bandwidth-auction",
+      "lines": [
+        "Next, a bandwidth auction. I designed both the admin and bidder sides.",
+        "The client found my live timeline of bids confusing, and asked for something simpler.",
+        "Looking back, they were right about my execution, and probably wrong about the idea."
+      ]
+    },
+    {
+      "id": "svastha",
+      "title": "Svastha",
+      "page": "work-svastha",
+      "lines": [
+        "Svastha is a privacy-first health records app I started myself.",
+        "I spent time with ASHA health workers in rural Karnataka.",
+        "Many people weren't using the app themselves. A health worker was using it for them.",
+        "That changed how I designed consent, privacy and safety."
+      ]
+    },
+    {
+      "id": "hobbyme",
+      "title": "HobbyMe",
+      "page": "work-hobbyme",
+      "lines": [
+        "HobbyMe is an app for picking up a new hobby, with courses, workshops and a community.",
+        "Getting started is easy. Keeping going is the hard part, so I designed reasons to come back."
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "What I'm looking for",
+      "page": "about",
+      "lines": [
+        "I want to grow with a product over the long run, own problems end to end, and learn from the people who use it.",
+        "My email and LinkedIn are just below. Thanks for listening."
+      ]
+    }
+  ],
+  "suggestions": ["What does she design?", "Tell me about Svastha", "What did she get wrong on File Share?", "What is she looking for?"],
+  "notCovered": "That's not something I've covered on this site, so I'd rather not guess. Please email me at sinchanasuresh417 at gmail dot com, or message me on LinkedIn."
+}

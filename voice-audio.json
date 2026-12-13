@@ -1,0 +1,197 @@
+{
+  "voice": "af_heart",
+  "engine": "Kokoro-82M (Apache-2.0)",
+  "speed": 1.05,
+  "clips": {
+    "answer:0": {
+      "file": "answer-0-c540ae089c.mp3",
+      "duration": 14.06,
+      "text": "I design the screens most people find boring: forms, tables, uploads and approval flows. Most of my work is on products where the rules come from somewhere else, like a compliance process, an auction format or a tax regime."
+    },
+    "answer:1": {
+      "file": "answer-1-bc779338dd.mp3",
+      "duration": 12.61,
+      "text": "I'm a UX/UI designer at Sakha Global in Bengaluru, where I've worked since September 2024. Before that I was a software engineering intern at Pratian Technologies for six months."
+    },
+    "answer:10": {
+      "file": "answer-10-faa4e8f82f.mp3",
+      "duration": 12.48,
+      "text": "I'm open to product design roles. I want to grow with a product over the long run, own problems end to end, learn from the people who use it, and help build something that genuinely changes how they live and work."
+    },
+    "answer:11": {
+      "file": "answer-11-c1e8f8217e.mp3",
+      "duration": 10.35,
+      "text": "The best way is email, at sinchanasuresh417 at gmail dot com. I'm also on LinkedIn and Behance; the links are at the bottom of every page."
+    },
+    "answer:12": {
+      "file": "answer-12-ddc8bc7c85.mp3",
+      "duration": 4.46,
+      "text": "My résumé is available on request. Just send me an email and I'll share it."
+    },
+    "answer:13": {
+      "file": "answer-13-d6486a81b8.mp3",
+      "duration": 5.29,
+      "text": "I work mostly in Figma and its ecosystem, plus Notion, and Claude with MCPs."
+    },
+    "answer:14": {
+      "file": "answer-14-0edade77ea.mp3",
+      "duration": 12.61,
+      "text": "I've worked in risk assessment and document verification, auctions, procure-to-pay, GST e-invoicing, specialty insurance, multi-tenant SaaS, consumer health and accessibility, and edtech."
+    },
+    "answer:15": {
+      "file": "answer-15-54852156f8.mp3",
+      "duration": 8.11,
+      "text": "I'm not an artist, but I love to sketch and paint. It makes me feel calm. There's a sketchbook on my About page: roll the dice to see a piece."
+    },
+    "answer:16": {
+      "file": "answer-16-7027703ef9.mp3",
+      "duration": 15.27,
+      "text": "I have the Google UX Design Professional Certificate and a UI/UX bootcamp from DesignBoat, both from 2024, and the BCG Strategic and Experience Design job simulation on Forage from 2025."
+    },
+    "answer:17": {
+      "file": "answer-17-34a40c920b.mp3",
+      "duration": 8.87,
+      "text": "Client work on this site is shown as rebuilds with invented names and data, to respect confidentiality. I can't share more than what's on the site."
+    },
+    "answer:2": {
+      "file": "answer-2-c30b272bd7.mp3",
+      "duration": 13.53,
+      "text": "I studied computer science, then spent six months as a software engineering intern before moving into design. So I read API responses and ask what data actually exists before I design screens that depend on it."
+    },
+    "answer:3": {
+      "file": "answer-3-46dd9a96b8.mp3",
+      "duration": 14.36,
+      "text": "Four habits. I learn the data model before the screens. I bring two options and a recommendation. Open questions go in as Figma comments between calls. And I fix known issues before presenting, so calls are spent on decisions."
+    },
+    "answer:4": {
+      "file": "answer-4-b0d45b6c2b.mp3",
+      "duration": 18.94,
+      "text": "File Share merged three upload flows into one place, for a risk and compliance portal that banks used every day. I was the only designer, with no access to users. I kept the steps people already knew, moved them, and let the product decide what each step contains. It was approved and handed to development."
+    },
+    "answer:5": {
+      "file": "answer-5-ac5840262b.mp3",
+      "duration": 21.89,
+      "text": "On File Share, I assumed one upload form with a file-type dropdown. That was wrong: the real model is a form that changes with the product, and there are six products. The client corrected me, and I fixed it by the next call. I also reviewed my own shipped screens and listed twelve things I'd fix, like a delete confirmation that didn't say how many files it would remove."
+    },
+    "answer:6": {
+      "file": "answer-6-829aab3685.mp3",
+      "duration": 21.27,
+      "text": "I designed a full admin and bidder system for auctioning bandwidth delivery windows. My live timeline of bids was rejected as confusing, and a simpler card view shipped. The client was right about my execution: the chart had no legend, no clear axis and no zoom. But I still think a timeline is the right way to show bids that overlap in time."
+    },
+    "answer:7": {
+      "file": "answer-7-ce0dea59aa.mp3",
+      "duration": 15.59,
+      "text": "A composite bid is a rule: start here, repeat every so many minutes, this many times. Each repeat becomes its own binding bid. So the confirm step, my own idea, expands the rule into the actual sub-bids with their real times before anyone commits."
+    },
+    "answer:8": {
+      "file": "answer-8-743d346419.mp3",
+      "duration": 19.03,
+      "text": "Svastha is a privacy-first health records app I started myself. I spent time with ASHA health workers and clinic visitors in rural Karnataka, and found many people weren't using the app themselves; a health worker was using it for them. That shaped consent, privacy and safety, and an elderly-first accessibility mode."
+    },
+    "answer:9": {
+      "file": "answer-9-efad0b79ab.mp3",
+      "duration": 17.3,
+      "text": "HobbyMe is a self-initiated app for picking up a hobby: courses, live workshops and a community in one place. I designed it end to end in a six-week sprint, from research and jobs to be done through to high-fidelity screens, with community, achievements and reminders to keep people going."
+    },
+    "notCovered": {
+      "file": "notcovered-28bccd6028.mp3",
+      "duration": 10.65,
+      "text": "That's not something I've covered on this site, so I'd rather not guess. Please email me at sinchanasuresh417 at gmail dot com, or message me on LinkedIn."
+    },
+    "sample": {
+      "file": "sample-d0cf332685.mp3",
+      "duration": 1.54,
+      "text": "Hi, this is how I sound."
+    },
+    "tour:auction:0": {
+      "file": "tour-auction-0-b41011ae0d.mp3",
+      "duration": 4.18,
+      "text": "Next, a bandwidth auction. I designed both the admin and bidder sides."
+    },
+    "tour:auction:1": {
+      "file": "tour-auction-1-807a20ff68.mp3",
+      "duration": 4.69,
+      "text": "The client found my live timeline of bids confusing, and asked for something simpler."
+    },
+    "tour:auction:2": {
+      "file": "tour-auction-2-1ba8886d5b.mp3",
+      "duration": 4.59,
+      "text": "Looking back, they were right about my execution, and probably wrong about the idea."
+    },
+    "tour:file-share:0": {
+      "file": "tour-file-share-0-c2d896bcf5.mp3",
+      "duration": 6.38,
+      "text": "File Share merged three upload flows into one place, for a risk and compliance portal banks use every day."
+    },
+    "tour:file-share:1": {
+      "file": "tour-file-share-1-a2b6b45354.mp3",
+      "duration": 5.78,
+      "text": "My first assumption was wrong. The real model is a form that changes shape depending on the product."
+    },
+    "tour:file-share:2": {
+      "file": "tour-file-share-2-17d59bde57.mp3",
+      "duration": 3.95,
+      "text": "Afterwards I reviewed my own work and listed twelve things I'd fix."
+    },
+    "tour:hobbyme:0": {
+      "file": "tour-hobbyme-0-c37cc2b97c.mp3",
+      "duration": 4.91,
+      "text": "HobbyMe is an app for picking up a new hobby, with courses, workshops and a community."
+    },
+    "tour:hobbyme:1": {
+      "file": "tour-hobbyme-1-3e0508ff60.mp3",
+      "duration": 5.46,
+      "text": "Getting started is easy. Keeping going is the hard part, so I designed reasons to come back."
+    },
+    "tour:how:0": {
+      "file": "tour-how-0-4eb9eee93e.mp3",
+      "duration": 10.22,
+      "text": "Being the only designer gave me four habits: data model before screens, two options and a recommendation, questions between calls, and fixing issues before presenting."
+    },
+    "tour:intro:0": {
+      "file": "tour-intro-0-05e0ffc1e5.mp3",
+      "duration": 3.48,
+      "text": "Hi, I'm Sinchana, a product designer from Bengaluru."
+    },
+    "tour:intro:1": {
+      "file": "tour-intro-1-048d49248f.mp3",
+      "duration": 5.78,
+      "text": "I design the screens most people find boring: forms, tables, uploads and approval flows."
+    },
+    "tour:intro:2": {
+      "file": "tour-intro-2-689e2a19c4.mp3",
+      "duration": 6.42,
+      "text": "I studied computer science first, so I always ask what data the API really sends before I draw anything."
+    },
+    "tour:outro:0": {
+      "file": "tour-outro-0-87a330989d.mp3",
+      "duration": 6.06,
+      "text": "I want to grow with a product over the long run, own problems end to end, and learn from the people who use it."
+    },
+    "tour:outro:1": {
+      "file": "tour-outro-1-de5bdb837b.mp3",
+      "duration": 3.29,
+      "text": "My email and LinkedIn are just below. Thanks for listening."
+    },
+    "tour:svastha:0": {
+      "file": "tour-svastha-0-57611b8ffc.mp3",
+      "duration": 3.9,
+      "text": "Svastha is a privacy-first health records app I started myself."
+    },
+    "tour:svastha:1": {
+      "file": "tour-svastha-1-71601ff274.mp3",
+      "duration": 3.24,
+      "text": "I spent time with ASHA health workers in rural Karnataka."
+    },
+    "tour:svastha:2": {
+      "file": "tour-svastha-2-775296a738.mp3",
+      "duration": 4.31,
+      "text": "Many people weren't using the app themselves. A health worker was using it for them."
+    },
+    "tour:svastha:3": {
+      "file": "tour-svastha-3-54b0c73d44.mp3",
+      "duration": 3.22,
+      "text": "That changed how I designed consent, privacy and safety."
+    }
+  }
+}

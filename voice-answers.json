@@ -1,0 +1,118 @@
+[
+  {
+    "keywords": ["design", "designs", "designer", "specialise", "specialize", "focus", "screens"],
+    "answer": "I design the screens most people find boring: forms, tables, uploads and approval flows. Most of my work is on products where the rules come from somewhere else, like a compliance process, an auction format or a tax regime.",
+    "page": "home"
+  },
+  {
+    "keywords": [
+      "sakha",
+      "global",
+      "current",
+      "currently",
+      "company",
+      "employer",
+      "experience",
+      "years",
+      "since",
+      "now",
+      "where",
+      "work",
+      "works"
+    ],
+    "answer": "I'm a UX/UI designer at Sakha Global in Bengaluru, where I've worked since September 2024. Before that I was a software engineering intern at Pratian Technologies for six months.",
+    "page": "about"
+  },
+  {
+    "keywords": [
+      "background",
+      "study",
+      "studied",
+      "education",
+      "degree",
+      "computer",
+      "science",
+      "engineering",
+      "college",
+      "intern",
+      "internship"
+    ],
+    "answer": "I studied computer science, then spent six months as a software engineering intern before moving into design. So I read API responses and ask what data actually exists before I design screens that depend on it.",
+    "page": "about"
+  },
+  {
+    "keywords": ["process", "habits", "approach", "method", "methods", "working", "workflow"],
+    "answer": "Four habits. I learn the data model before the screens. I bring two options and a recommendation. Open questions go in as Figma comments between calls. And I fix known issues before presenting, so calls are spent on decisions.",
+    "page": "home"
+  },
+  {
+    "keywords": ["file", "share", "upload", "risk", "compliance", "bank", "banks", "portal", "kyc"],
+    "answer": "File Share merged three upload flows into one place, for a risk and compliance portal that banks used every day. I was the only designer, with no access to users. I kept the steps people already knew, moved them, and let the product decide what each step contains. It was approved and handed to development.",
+    "page": "work-file-share"
+  },
+  {
+    "keywords": ["wrong", "mistake", "mistakes", "twelve", "12", "review", "lesson", "lessons", "failed", "file", "share"],
+    "answer": "On File Share, I assumed one upload form with a file-type dropdown. That was wrong: the real model is a form that changes with the product, and there are six products. The client corrected me, and I fixed it by the next call. I also reviewed my own shipped screens and listed twelve things I'd fix, like a delete confirmation that didn't say how many files it would remove.",
+    "page": "work-file-share"
+  },
+  {
+    "keywords": ["auction", "auctions", "bandwidth", "bid", "bids", "bidding", "timeline", "rejected", "client", "simple", "simpler"],
+    "answer": "I designed a full admin and bidder system for auctioning bandwidth delivery windows. My live timeline of bids was rejected as confusing, and a simpler card view shipped. The client was right about my execution: the chart had no legend, no clear axis and no zoom. But I still think a timeline is the right way to show bids that overlap in time.",
+    "page": "work-bandwidth-auction"
+  },
+  {
+    "keywords": ["composite", "sub", "rule", "confirm", "defend"],
+    "answer": "A composite bid is a rule: start here, repeat every so many minutes, this many times. Each repeat becomes its own binding bid. So the confirm step, my own idea, expands the rule into the actual sub-bids with their real times before anyone commits.",
+    "page": "work-bandwidth-auction"
+  },
+  {
+    "keywords": ["svastha", "health", "records", "asha", "karnataka", "rural", "patient", "elderly", "accessibility", "consent", "privacy"],
+    "answer": "Svastha is a privacy-first health records app I started myself. I spent time with ASHA health workers and clinic visitors in rural Karnataka, and found many people weren't using the app themselves; a health worker was using it for them. That shaped consent, privacy and safety, and an elderly-first accessibility mode.",
+    "page": "work-svastha"
+  },
+  {
+    "keywords": ["hobbyme", "hobby", "courses", "workshop", "workshops", "consumer", "motivated"],
+    "answer": "HobbyMe is a self-initiated app for picking up a hobby: courses, live workshops and a community in one place. I designed it end to end in a six-week sprint, from research and jobs to be done through to high-fidelity screens, with community, achievements and reminders to keep people going.",
+    "page": "work-hobbyme"
+  },
+  {
+    "keywords": ["looking", "hire", "hiring", "roles", "open", "job", "jobs", "next", "want", "available", "opportunity"],
+    "answer": "I'm open to product design roles. I want to grow with a product over the long run, own problems end to end, learn from the people who use it, and help build something that genuinely changes how they live and work.",
+    "page": "about"
+  },
+  {
+    "keywords": ["contact", "email", "reach", "linkedin", "behance", "talk", "touch", "connect"],
+    "answer": "The best way is email, at sinchanasuresh417 at gmail dot com. I'm also on LinkedIn and Behance; the links are at the bottom of every page.",
+    "page": "about"
+  },
+  {
+    "keywords": ["resume", "cv", "download", "pdf"],
+    "answer": "My résumé is available on request. Just send me an email and I'll share it.",
+    "page": "about"
+  },
+  {
+    "keywords": ["tools", "figma", "software", "notion", "claude", "stack"],
+    "answer": "I work mostly in Figma and its ecosystem, plus Notion, and Claude with MCPs.",
+    "page": "about"
+  },
+  {
+    "keywords": ["domains", "industries", "industry", "insurance", "procure", "gst", "edtech", "saas"],
+    "answer": "I've worked in risk assessment and document verification, auctions, procure-to-pay, GST e-invoicing, specialty insurance, multi-tenant SaaS, consumer health and accessibility, and edtech.",
+    "page": "home"
+  },
+  {
+    "keywords": ["art", "sketch", "sketchbook", "paint", "painting", "drawing", "dice", "calm"],
+    "answer": "I'm not an artist, but I love to sketch and paint. It makes me feel calm. There's a sketchbook on my About page: roll the dice to see a piece.",
+    "page": "about"
+  },
+  {
+    "keywords": ["certification", "certifications", "certificate", "certified", "google", "bootcamp", "forage"],
+    "answer": "I have the Google UX Design Professional Certificate and a UI/UX bootcamp from DesignBoat, both from 2024, and the BCG Strategic and Experience Design job simulation on Forage from 2025.",
+    "page": "about"
+  },
+  {
+    "keywords": ["nda", "names", "clients", "confidential", "anonymous", "invented"],
+    "answer": "Client work on this site is shown as rebuilds with invented names and data, to respect confidentiality. I can't share more than what's on the site.",
+    "page": "home"
+  }
+]

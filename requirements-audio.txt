@@ -1,0 +1,5 @@
+# Only needed for `npm run build:audio` (making the voice guide's recordings). The website itself needs none of this.
+kokoro-onnx==0.6.1
+soundfile==0.14.0
+numpy==2.5.5
+onnxruntime==1.32.0
