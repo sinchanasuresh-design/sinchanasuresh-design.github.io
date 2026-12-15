@@ -44,6 +44,53 @@ document.addEventListener('click', e => {
   void navigate(urlFor(g.dataset.go ?? 'home'));
 });
 
+/* ---------- links to a section on the same page (e.g. Contact): keep going until it is reached,
+   even if pictures load and the page grows while scrolling ---------- */
+document.addEventListener('click', e => {
+  const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
+  const id = a?.getAttribute('href')?.slice(1);
+  const target = id ? document.getElementById(id) : null;
+  if (!a || !target) return;
+  e.preventDefault();
+  history.replaceState(history.state, '', `#${id}`);
+  let tries = 0,
+    last = -1;
+  const go = () => {
+    const top = target.getBoundingClientRect().top + scrollY - 80;
+    const goal = Math.min(top, document.documentElement.scrollHeight - innerHeight);
+    if (Math.abs(scrollY - goal) < 4 || tries++ > 8) return;
+    scrollTo({ top: goal, behavior: reduce || last >= 0 ? 'auto' : 'smooth' });
+    last = goal;
+    window.setTimeout(go, reduce ? 50 : 700);
+  };
+  go();
+});
+
+/* ---------- email links: also copy the address, for visitors with no email app set up ---------- */
+document.addEventListener('click', e => {
+  const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="mailto:"]');
+  if (!a || !navigator.clipboard) return;
+  const email = a.href.replace(/^mailto:/, '').split('?')[0] ?? '';
+  navigator.clipboard.writeText(email).then(
+    () => {
+      let toast = maybe('#copyToast');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'copyToast';
+        toast.className = 'copy-toast';
+        toast.setAttribute('role', 'status');
+        document.body.appendChild(toast);
+      }
+      toast.textContent = `Email copied: ${email}`;
+      toast.classList.add('on');
+      window.setTimeout(() => toast?.classList.remove('on'), 2600);
+    },
+    () => {
+      /* copying not allowed: the email app still opens */
+    }
+  );
+});
+
 /* ---------- top bar shadow ---------- */
 addEventListener('scroll', () => maybe('#nav')?.classList.toggle('scrolled', scrollY > 8), { passive: true });
 

@@ -4364,3 +4364,9 @@ main {
 .low-fps .st { animation: none !important; transition: none !important; }
 .low-fps .hero-block::before,
 .low-fps .hero-block::after { animation: none !important; }
+/* "Email copied" note */
+.copy-toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 70; transform: translate(-50%, 12px);
+  padding: 10px 16px; border-radius: 999px; background: var(--inverse); color: var(--on-inverse); font: 500 14px/1.3 var(--font-sans);
+  opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; box-shadow: 0 12px 28px -12px rgba(20,15,40,.5); }
+.copy-toast.on { opacity: 1; transform: translate(-50%, 0); }
+html { scroll-padding-top: 80px; }

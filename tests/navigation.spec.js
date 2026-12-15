@@ -56,3 +56,17 @@ test('nav marks the current section', async ({ page }) => {
   await page.goto('/work/svastha/');
   await expect(page.locator('[data-navkey="home"]')).toHaveAttribute('aria-current', 'page');
 });
+
+test('Contact scrolls to the contact details, and clicking the email copies it', async ({ page, context, browserName }) => {
+  test.skip(browserName !== 'chromium');
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/work/svastha/');
+  const contact = page.locator('[href="#contact"]');
+  test.skip(!(await contact.isVisible()), 'Contact is in the top bar on wider screens only');
+  await contact.click();
+  await expect(page.locator('#contact')).toBeInViewport();
+  await page.evaluate(() => document.querySelector('a[href^="mailto:"]')?.addEventListener('click', e => e.preventDefault())); // don't open a mail app in the test
+  await page.locator('#contact a[href^="mailto:"]').click();
+  await expect(page.locator('#copyToast')).toHaveText(/Email copied: sinchanasuresh417@gmail.com/);
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('sinchanasuresh417@gmail.com');
+});
