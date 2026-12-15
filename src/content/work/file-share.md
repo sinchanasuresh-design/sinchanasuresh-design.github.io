@@ -19,7 +19,7 @@ description: "Case study: merging three upload flows into one place for a risk a
     <div class="back"><button class="arrow-link" data-go="home"><span aria-hidden="true">←</span> All work</button></div>
     <div class="cs-title">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <span class="eyebrow mono">Case study 01 · Risk &amp; compliance</span>
+        <span class="eyebrow mono">Case study 01 · Risk &amp; compliance · 7 min read</span>
         <h1 class="h1">Three upload flows, one place to move a file.</h1>
       </div>
       <p class="lead">How I merged a new file-sharing module into a portal that banks already used every day, with no users to talk to and a wrong first assumption.</p>
@@ -66,7 +66,7 @@ description: "Case study: merging three upload flows into one place for a risk a
         <h2 class="h2">No users, no researcher, and told not to dig.</h2>
         <div class="prose">
           <p>I was the only designer, with no senior or design lead. I was new to the company and new to risk and compliance. The end users were in the US, behind a client relationship and an NDA, so I had no access to any of them. My manager said there wasn't time to dig: follow what's in the Jira tickets.</p>
-          <p>My evidence was screenshots of the current system, acceptance criteria, and a weekly call with the client's product owner.</p>
+          <p>My evidence was screenshots of the current system, acceptance criteria, and a daily evening call with the client's product owner and product manager.</p>
         </div>
         <h3 class="h3" style="margin:40px 0 14px">What I got wrong <span class="sticky">my favourite mistake, honestly</span></h3>
         <div class="prose">
@@ -95,7 +95,7 @@ description: "Case study: merging three upload flows into one place for a risk a
       <section class="cs-sec" data-toc="Decisions">
         <div class="sec-label"><span class="mono">04</span><span class="mono" style="color:var(--ink-3)">The decisions</span></div>
         <h2 class="h2">Change where it lives, not how it works.</h2>
-        <div class="prose"><p>The biggest call was what to do with the three upload experiences. I had three real options.</p></div>
+        <div class="prose"><p>The biggest call was what to do with the three upload experiences. I had three real options. I lay out all three here; on client calls I keep it to two.</p></div>
         <figure class="fig">
           <div class="options">
             <div class="opt"><span class="mono" style="color:var(--ink-3)">Option A</span><h3 class="h4">Design one new pattern from scratch</h3><dl><div><dt class="mono">Gives</dt><dd>The cleanest result, one consistent model.</dd></div><div><dt class="mono">Costs</dt><dd>Every existing user relearns a task they do daily.</dd></div></dl></div>
@@ -154,7 +154,7 @@ description: "Case study: merging three upload flows into one place for a risk a
         <div class="sec-label"><span class="mono">05</span><span class="mono" style="color:var(--ink-3)">Working method</span></div>
         <h2 class="h2">After the correction, I changed how I ran the calls.</h2>
         <div class="prose">
-          <p>Two options per feature, walked through on the call. Never three, because more than two left the client confused. Questions went in as Figma comments between calls, so answers came back in days instead of a week. Known issues were fixed before presenting, so the call was spent on decisions.</p>
+          <p>Two options per feature, each one prototyped so the client could see how it works. Never three, because more than two left the client confused. When a design was ready, the product owner and product manager left comments in the Figma file, then went through the prototype to check the functionality. Known issues were fixed before presenting, so the call was spent on decisions.</p>
           <p>What I'd change: I gave two options and let the client choose. I should have given two options with a recommendation and a reason. The client wasn't sure how it should work either. That's why they hired a designer.</p>
         </div>
       </section>
@@ -163,7 +163,7 @@ description: "Case study: merging three upload flows into one place for a risk a
         <h2 class="h2">Approved, and honestly unmeasured.</h2>
         <div class="prose">
           <p>The design was approved and handed to development. The client said the flow “looks smooth now.”</p>
-          <p>There was no instrumentation and no baseline, so “it's better” is an informed opinion, not a finding. Next time I'd measure the thing I'm about to replace before replacing it.</p>
+          <p>I also shared the prototype link with three colleagues and asked them to complete the flow. But there was no instrumentation and no baseline, so “it's better” is an informed opinion, not a finding. Next time I'd measure the thing I'm about to replace before replacing it.</p>
         </div>
       </section>
       <section class="cs-sec" data-toc="What I'd change">

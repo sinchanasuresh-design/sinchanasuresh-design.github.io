@@ -21,7 +21,7 @@ description: "Case study: a self-initiated app for picking up a hobby, with cour
     <div class="back"><button class="arrow-link" data-go="home"><span aria-hidden="true">←</span> All work</button></div>
     <div class="cs-title">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <span class="eyebrow mono">Case study 04 · Consumer learning</span>
+        <span class="eyebrow mono">Case study 04 · Consumer learning · 2 min read</span>
         <h1 class="h1">Getting started is easy. Keeping going is the hard part.</h1>
       </div>
       <p class="lead">HobbyMe is a self-initiated app for people who want to pick up a hobby: find a course or a live workshop, book it, and stay motivated long enough to finish.</p>
@@ -63,7 +63,7 @@ description: "Case study: a self-initiated app for picking up a hobby, with cour
       <section class="cs-sec" data-toc="Getting started">
         <div class="sec-label"><span class="mono">03</span><span class="mono" style="color:var(--ink-3)">Getting started</span></div>
         <h2 class="h2">Personal from the first screen.</h2>
-        <div class="prose"><p>The walkthrough shows what the app offers, then asks people to choose an area of interest. Home then opens on courses that match it, instead of a generic catalogue.</p></div>
+        <div class="prose"><p>The walkthrough shows what the app offers, then asks people to choose an area of interest. Home then opens on courses that match it, instead of a generic catalogue.</p><p>I designed two versions of onboarding and timed friends going through each one on Zoom calls. The earlier version took about 4 minutes; the new one took about 90 seconds, so I kept it. Friends aren't real users, so this was a quick check, not proof.</p></div>
         <figure class="fig"><div class="shots-row three"><div class="shots-item"><figure class="pshot"><img src="/assets/images/projects/hobbyme/walk.webp" alt="Walkthrough: explore diverse courses" loading="lazy" width="640" height="1337" decoding="async"></figure><span class="reel-cap">Walkthrough</span></div><div class="shots-item"><figure class="pshot"><img src="/assets/images/projects/hobbyme/interest.webp" alt="Select your area of interest" loading="lazy" width="640" height="1337" decoding="async"></figure><span class="reel-cap">Pick an interest</span></div><div class="shots-item"><figure class="pshot"><img src="/assets/images/projects/hobbyme/home.webp" alt="Home with search, free trial and popular courses" loading="lazy" width="640" height="1337" decoding="async"></figure><span class="reel-cap">Home</span></div></div>
           <figcaption><span class="mono">My design</span>Onboarding into a personalised home.</figcaption>
         </figure>

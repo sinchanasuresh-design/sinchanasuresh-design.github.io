@@ -19,7 +19,7 @@ description: "Case study: an admin and bidder system for auctioning bandwidth de
     <div class="back"><button class="arrow-link" data-go="home"><span aria-hidden="true">←</span> All work</button></div>
     <div class="cs-title">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <span class="eyebrow mono">Case study 02 · Auctions</span>
+        <span class="eyebrow mono">Case study 02 · Auctions · 5 min read</span>
         <h1 class="h1">I designed the ambitious version. The client asked for simple.</h1>
       </div>
       <p class="lead">A full admin and bidder system for auctioning bandwidth delivery windows, and an honest look at whether the client was right to reject my timeline.</p>

@@ -21,7 +21,7 @@ description: "Case study: a privacy-first health records app shaped by time with
     <div class="back"><button class="arrow-link" data-go="home"><span aria-hidden="true">←</span> All work</button></div>
     <div class="cs-title">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <span class="eyebrow mono">Case study 03 · Health &amp; accessibility</span>
+        <span class="eyebrow mono">Case study 03 · Health &amp; accessibility · 4 min read</span>
         <h1 class="h1">The person holding the phone isn't always the patient.</h1>
       </div>
       <p class="lead">Svastha is a privacy-first health records app for managing chronic conditions and family health data. I started it myself, and went to rural Karnataka to see who would really use it.</p>
@@ -53,7 +53,7 @@ description: "Case study: a privacy-first health records app shaped by time with
         <div class="sec-label"><span class="mono">02</span><span class="mono" style="color:var(--ink-3)">Research</span></div>
         <h2 class="h2">Contextual inquiry with ASHA workers and clinic visitors.</h2>
         <div class="prose">
-          <p>I spent time with ASHA community health workers and with people visiting rural clinics in Karnataka, watching how health information actually moves between patients, families, workers and clinics.</p>
+          <p>Over four or five visits to a village near Ramanagara in Karnataka, I spent time with four or five ASHA community health workers and with people visiting rural clinics, watching how health information actually moves between patients, families, workers and clinics.</p>
         </div>
         <span class="hand hand-inline">the finding that changed the whole project</span>
         <blockquote class="pull">Many people weren't using the app themselves. A health worker was using it on their behalf.</blockquote>

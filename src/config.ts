@@ -14,7 +14,7 @@ export const config = {
   /** Résumé: leave '' to show "On request". To offer a download, upload the PDF
       to public/assets/files/ and put its address here, e.g. '/assets/files/Sinchana_S_Resume.pdf'.
       Anything in public/ is public — including a phone number inside the PDF. */
-  RESUME_URL: '',
+  RESUME_URL: '/assets/files/Sinchana_S_Resume.pdf',
 
   /** where the voice guide's pre-made audio lives (made by `npm run build:audio`) */
   AUDIO_BASE: '/audio/',

@@ -77,7 +77,7 @@
   },
   {
     "keywords": ["looking", "hire", "hiring", "roles", "open", "job", "jobs", "next", "want", "available", "opportunity"],
-    "answer": "I'm open to product design roles. I want to grow with a product over the long run, own problems end to end, learn from the people who use it, and help build something that genuinely changes how they live and work.",
+    "answer": "I'm open to product design roles, in Bengaluru, hybrid or remote. I want to grow with a product over the long run, own problems end to end, learn from the people who use it, and help build something that genuinely changes how they live and work.",
     "page": "about"
   },
   {
@@ -101,12 +101,12 @@
   },
   {
     "keywords": ["resume", "cv", "download", "pdf"],
-    "answer": "My résumé is available on request. Just send me an email and I'll share it.",
+    "answer": "You can download my résumé from the contact section at the bottom of any page. Or email me and I'll send it.",
     "page": "about"
   },
   {
     "keywords": ["tools", "figma", "software", "notion", "claude", "stack"],
-    "answer": "I work mostly in Figma and its ecosystem, plus Notion, and Claude with MCPs.",
+    "answer": "I work mostly in Figma and its ecosystem, plus Notion, and Claude with MCPs. I studied computer science, so I'm comfortable with HTML and CSS too.",
     "page": "about"
   },
   {

@@ -52,3 +52,16 @@ describe('captions', () => {
     expect(captionHtml('<b>', null)).toBe('&lt;b&gt;');
   });
 });
+
+describe('Chitthi', () => {
+  it('the contact answer mentions writing a chitthi', () => {
+    expect(answerFor('How can I contact her?')).toMatch(/write me a chitthi/);
+    expect(answerFor('can I write her a letter')).toMatch(/chitthi/);
+  });
+});
+
+describe('Résumé and tools answers', () => {
+  it('points to the résumé download', () => {
+    expect(answerFor('can I download your resume')).toMatch(/download my résumé/);
+  });
+});

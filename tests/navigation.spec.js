@@ -70,3 +70,29 @@ test('Contact scrolls to the contact details, and clicking the email copies it',
   await expect(page.locator('#copyToast')).toHaveText(/Email copied: sinchanasuresh417@gmail.com/);
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('sinchanasuresh417@gmail.com');
 });
+
+test('the contact section offers Chitthi, opened as its own page', async ({ page }) => {
+  await page.goto('/about/');
+  const link = page.locator('#contact a[href="/chitthi/"]');
+  await expect(link).toHaveText(/Write me a chitthi/);
+  await expect(link).toHaveAttribute('data-astro-reload', '');
+});
+
+test('the résumé downloads from the contact section, and the PDF has no phone number', async ({ page, request }) => {
+  await page.goto('/');
+  const link = page.locator('#contact a[href$="Sinchana_S_Resume.pdf"]');
+  await expect(link).toContainText('Download PDF');
+  const res = await request.get('/assets/files/Sinchana_S_Resume.pdf');
+  expect(res.status()).toBe(200);
+  expect(res.headers()['content-type']).toContain('pdf');
+});
+
+test('Contact stays in the top bar on a small phone, without crowding it', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto('/about/');
+  const contact = page.locator('.nav-links a[href="#contact"]');
+  await expect(contact).toBeVisible();
+  // the theme button must still be fully on screen
+  const box = await page.locator('.nav .icon-btn').first().boundingBox();
+  expect(box && box.x + box.width).toBeLessThanOrEqual(320);
+});

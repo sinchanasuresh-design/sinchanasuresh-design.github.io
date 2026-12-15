@@ -1,6 +1,7 @@
 ---
 /* Contact footer on every page. Text and links come from src/data/site.json. */
 import SITE from '../data/site.json';
+import { config } from '../config';
 const { contact: c, footer: f } = SITE;
 const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
 ---
@@ -18,7 +19,11 @@ const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
         <a href={c.behance} target="_blank" rel="noopener"><span>{bare(c.behance)}</span><span class="mono">Behance ↗</span></a>
         {/* Chitthi is its own page, so it opens with a full page load (data-astro-reload) */}
         <a href={c.chitthi} data-astro-reload><span>{f.chitthi}</span><span class="mono">Chitthi ✉</span></a>
-        <div id="resumeRow"><span>Résumé</span><span class="mono">On request</span></div>
+        {config.RESUME_URL ? (
+          <a href={config.RESUME_URL} target="_blank" rel="noopener" download="Sinchana_S_Resume.pdf"><span>Résumé, one page</span><span class="mono">Download PDF ↓</span></a>
+        ) : (
+          <div id="resumeRow"><span>Résumé</span><span class="mono">On request</span></div>
+        )}
       </div>
     </div>
     <div class="foot-base"><span>{f.copyright}</span><span>{f.ndaNote}</span></div>

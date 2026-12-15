@@ -281,11 +281,6 @@ em.ac {
   width: 17px;
   height: 17px;
 }
-@media (max-width: 560px) {
-  .nav-links a.hide-s {
-    display: none;
-  }
-}
 .arrow-link,
 .btn {
   display: inline-flex;
@@ -416,12 +411,14 @@ em.ac {
 }
 .status {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start; /* keeps the dot on the first line when the text wraps on phones */
   gap: 8px;
   font-size: 14px;
   color: var(--ink-2);
 }
 .status i {
+  flex: none;
+  margin-top: calc((1lh - 7px) / 2);
   width: 7px;
   height: 7px;
   border-radius: 50%;
@@ -4370,3 +4367,25 @@ main {
   opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; box-shadow: 0 12px 28px -12px rgba(20,15,40,.5); }
 .copy-toast.on { opacity: 1; transform: translate(-50%, 0); }
 html { scroll-padding-top: 80px; }
+
+/* small phones: Work, About, Contact and the theme button all fit in the top bar */
+@media (max-width: 380px) {
+  .nav .nav-links {
+    gap: 0;
+  }
+  .nav .nav-links a {
+    padding: 6px 7px;
+  }
+}
+@media (max-width: 340px) {
+  .nav .wrap {
+    padding-inline: 14px;
+  }
+  .nav .nav-links a {
+    padding: 6px 5px;
+    font-size: 13.5px;
+  }
+  .nav .brand {
+    gap: 7px;
+  }
+}

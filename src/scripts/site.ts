@@ -7,7 +7,6 @@
 import { navigate } from 'astro:transitions/client';
 import { urlFor } from '../lib/routes';
 import { $$, maybe, onPage, reduceMotion } from '../lib/dom';
-import { config } from '../config';
 
 const reduce = reduceMotion();
 const root = document.documentElement;
@@ -216,15 +215,6 @@ onPage('main', main => {
       if (e.key === 'ArrowLeft') r.scrollBy({ left: -240 });
     });
   });
-  const rr = maybe('#resumeRow');
-  if (rr && config.RESUME_URL) {
-    const a = document.createElement('a');
-    a.href = config.RESUME_URL;
-    a.target = '_blank';
-    a.rel = 'noopener';
-    a.innerHTML = '<span>Résumé</span><span class="mono">Download PDF ↗</span>';
-    rr.replaceWith(a);
-  }
   return () => offs.forEach(f => f());
 });
 
