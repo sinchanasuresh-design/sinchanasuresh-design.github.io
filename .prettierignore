@@ -1,0 +1,11 @@
+# Page markup is kept exactly as designed (formatting it could change spacing on the page)
+src/content/work/
+src/pages/
+src/components/
+src/layouts/
+src/styles/
+public/
+dist/
+.astro/
+package-lock.json
+src/data/voice-audio.json
