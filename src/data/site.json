@@ -10,11 +10,20 @@
   "contact": {
     "email": "sinchanasuresh417@gmail.com",
     "linkedin": "https://linkedin.com/in/sinchana-s-suresh",
-    "behance": "https://www.behance.net/sinchana"
+    "behance": "https://www.behance.net/sinchana",
+    "chitthi": "/chitthi/"
   },
   "nav": [
-    { "label": "Work", "href": "/", "key": "home" },
-    { "label": "About", "href": "/about/", "key": "about" }
+    {
+      "label": "Work",
+      "href": "/",
+      "key": "home"
+    },
+    {
+      "label": "About",
+      "href": "/about/",
+      "key": "about"
+    }
   ],
   "footer": {
     "eyebrow": "Contact",
@@ -22,6 +31,7 @@
     "lead": "Working on something with a lot of rules?",
     "highlight": "Let's talk.",
     "copyright": "© 2026 Sinchana S · Bengaluru",
-    "ndaNote": "Client work shown as NDA-safe rebuilds with invented data"
+    "ndaNote": "Client work shown as NDA-safe rebuilds with invented data",
+    "chitthi": "Not in a hurry? Write me a chitthi, a little letter that lands in my inbox."
   }
 }

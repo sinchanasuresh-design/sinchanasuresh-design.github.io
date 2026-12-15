@@ -16,6 +16,8 @@ const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '');
         <a href={`mailto:${c.email}`}><span>{c.email}</span><span class="mono">Email</span></a>
         <a href={c.linkedin} target="_blank" rel="noopener"><span>{bare(c.linkedin)}</span><span class="mono">LinkedIn ↗</span></a>
         <a href={c.behance} target="_blank" rel="noopener"><span>{bare(c.behance)}</span><span class="mono">Behance ↗</span></a>
+        {/* Chitthi is its own page, so it opens with a full page load (data-astro-reload) */}
+        <a href={c.chitthi} data-astro-reload><span>{f.chitthi}</span><span class="mono">Chitthi ✉</span></a>
         <div id="resumeRow"><span>Résumé</span><span class="mono">On request</span></div>
       </div>
     </div>
