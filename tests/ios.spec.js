@@ -32,3 +32,17 @@ test.describe('iPhone: no zoom when tapping a field', () => {
     expect(sh).toBeLessThanOrEqual(vh);
   });
 });
+
+// A box that scrolls sideways must be reachable with the keyboard (tabindex="0"),
+// whether or not it overflows on this machine's fonts.
+test('every sideways-scrolling box can be reached with the keyboard', async ({ page }) => {
+  for (const path of ['/', '/about/', '/work/file-share/', '/work/bandwidth-auction/', '/work/svastha/', '/work/hobbyme/']) {
+    await page.goto(path);
+    const missing = await page.evaluate(() =>
+      [...document.querySelectorAll('.scroll-x, .reel')]
+        .filter(e => e.getAttribute('tabindex') !== '0' && !e.querySelector('a, button, input, select, textarea, [tabindex="0"]'))
+        .map(e => e.className)
+    );
+    expect(missing, path).toEqual([]);
+  }
+});

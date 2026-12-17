@@ -142,7 +142,7 @@ description: "Case study: an admin and bidder system for auctioning bandwidth de
             <div>
               <div class="modal" aria-live="polite">
                 <div class="modal-h"><span class="h4" style="font-size:16px">Confirm your bid</span><span class="pill comp" id="cbBadge">COMPOSITE</span></div>
-                <div class="modal-b scroll-x">
+                <div class="modal-b scroll-x" tabindex="0" role="region" aria-label="Your bids (scrolls sideways)">
                   <table class="tbl" style="min-width:340px"><thead><tr><th>Bid</th><th>Delivery window</th><th>Payload</th><th>Amount</th></tr></thead><tbody id="cbRows"></tbody></table>
                 </div>
                 <div id="cbWarn"></div>

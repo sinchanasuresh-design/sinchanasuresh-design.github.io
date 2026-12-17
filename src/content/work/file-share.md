@@ -113,7 +113,7 @@ description: "Case study: merging three upload flows into one place for a risk a
               <div class="seg" id="rtSeg" role="group" aria-label="Table"><button aria-pressed="true">Requests</button><button aria-pressed="false">Reports</button></div>
               <div style="display:flex;align-items:center;gap:10px"><span class="caption">Viewing as</span><div class="seg" id="roleSeg" role="group" aria-label="Role"><button aria-pressed="true">Client</button><button aria-pressed="false">Analyst</button></div></div>
             </div>
-            <div class="scroll-x">
+            <div class="scroll-x" tabindex="0" role="region" aria-label="Requests table (scrolls sideways)">
               <table class="tbl" id="fsTable" style="min-width:640px">
                 <thead><tr><th>File</th><th>Product</th><th class="col-org">Organisation</th><th>Uploaded</th><th>Status</th><th>Actions</th></tr></thead>
                 <tbody></tbody>
