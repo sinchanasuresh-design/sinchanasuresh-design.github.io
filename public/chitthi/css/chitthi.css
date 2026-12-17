@@ -262,3 +262,24 @@
   .scrim{position:fixed;inset:0;z-index:5;background:radial-gradient(80% 80% at 50% 45%,rgba(60,35,15,.18),rgba(40,22,8,.42));
     opacity:0;pointer-events:none;transition:opacity .6s ease}
   .scrim.on{opacity:1}
+
+/* ================= iPhone and iPad fixes ================= */
+/* The letter's height follows the screen that is actually visible: --vvh is set from the
+   visual viewport (it shrinks when the keyboard opens). dvh is the fallback, 100vh the last resort. */
+:root{
+  --H:min(calc(100vh - var(--dw) * .5 - 38px),660px);
+  --H:min(calc(var(--vvh, 100dvh) - var(--dw) * .5 - 38px),660px);
+}
+.scene{min-height:100dvh}
+/* Safari on iPhone zooms the whole page into any text box under 16px, so the letter is 16px on touch screens */
+@media (pointer:coarse){
+  .sheet textarea{font-size:16px;line-height:24px;
+    background:repeating-linear-gradient(transparent 0 23px,rgba(179,38,30,.15) 23px 24px);background-attachment:local}
+  .s-dear{font-size:16px;line-height:24px}
+  .send{min-height:44px}
+}
+/* keep the top buttons and the address line clear of the notch and the home bar */
+.top{top:max(14px, env(safe-area-inset-top));left:max(14px, env(safe-area-inset-left));right:max(14px, env(safe-area-inset-right))}
+.url{bottom:max(10px, env(safe-area-inset-bottom))}
+/* hidden screen-reader text: pinned in place so it can't make the page scroll */
+.sr{top:0;left:0}
