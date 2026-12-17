@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chitthi · write Sinchana a letter</title>
 <meta name="description" content="Get a letter from the Chitthi box, write to Sinchana, and a dove carries it to her inbox.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,7 +76,8 @@
           <div class="addr" id="addr"><span class="stampo" aria-hidden="true">?</span><span id="addrText">Add your <b>email or phone</b></span></div>
           <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_subject" value="A new chitthi from your portfolio">
-          <input type="hidden" name="_captcha" value="false">
+          <!-- Only used if JavaScript is off: FormSubmit then shows its "I'm not a robot" check -->
+          <input type="hidden" name="_captcha" value="true">
           <input type="hidden" name="_template" value="table">
           <button class="send wait" type="submit">TEAR &amp; SEND ♥</button>
           <div class="s-foot">POSTAGE PAID IN KINDNESS</div>
@@ -101,5 +102,15 @@
 <script src="js/config.js"></script>
 <script src="js/dove.js"></script>
 <script src="js/app.js"></script>
+<script>
+/* iPhone and iPad: keep the letter inside the part of the screen you can see, and keep the line you are typing on visible above the keyboard. */
+(function(){
+  var vv = window.visualViewport; if (!vv) return;
+  var root = document.documentElement, msg = document.getElementById('msg');
+  function fit(){ root.style.setProperty('--vvh', Math.round(vv.height) + 'px'); }
+  fit(); vv.addEventListener('resize', fit);
+  if (msg) msg.addEventListener('focus', function(){ setTimeout(function(){ fit(); msg.scrollIntoView({block:'nearest'}); }, 300); });
+})();
+</script>
 </body>
 </html>
