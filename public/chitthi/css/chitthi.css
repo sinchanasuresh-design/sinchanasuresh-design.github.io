@@ -283,3 +283,14 @@
 .url{bottom:max(10px, env(safe-area-inset-bottom))}
 /* hidden screen-reader text: pinned in place so it can't make the page scroll */
 .sr{top:0;left:0}
+/* the "From" line at the top of the letter: where people write their email or phone */
+.sheet .addr{margin:10px 0 0}
+.addr-l{flex:none;font:700 11px var(--font-type);letter-spacing:.06em;text-transform:uppercase}
+.addr input{flex:1;min-width:0;border:0;border-bottom:1.5px dotted rgba(179,38,30,.55);background:transparent;padding:4px 2px;
+  font:400 14px var(--font-type);color:inherit;outline:none;border-radius:0}
+.addr input::placeholder{color:inherit;opacity:.5}
+.addr input:focus{border-bottom-style:solid;border-bottom-color:#b3261e}
+.addr:focus-within{border-style:solid;background:rgba(179,38,30,.04)}
+.addr.bad{border-color:#b3261e}
+.addr.bad .stampo{opacity:1}
+@media (pointer:coarse){ .addr input{font-size:16px} }

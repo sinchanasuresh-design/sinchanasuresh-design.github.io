@@ -28,5 +28,27 @@ test('Chitthi will not send a letter without an email or phone', async ({ page }
   await page.locator('#letter button.send').evaluate(b => b.click());
   await page.waitForTimeout(800);
   expect(sent).toBe(0);
-  await expect(page.locator('#addrText')).toContainText(/email or phone/i);
+  await expect(page.locator('#addr')).toHaveClass(/nudge/);
+});
+
+test('Chitthi sends once the From line has an email', async ({ page }) => {
+  let body = '';
+  await page.route(/script\.google\.com|formsubmit\.co/, route => {
+    body = route.request().postData() || '';
+    return route.fulfill({ status: 200, contentType: 'application/json', body: '{"success":"true"}' });
+  });
+  await page.goto('/chitthi/');
+  await page.waitForFunction(() => !!window.CHITTHI_CONFIG);
+  await expect(page.locator('label[for="from"]')).toHaveText('From:');
+  await page.locator('#msg').evaluate(el => {
+    el.value = 'Loved the File Share case study, can we talk?';
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  await page.locator('#from').evaluate(el => {
+    el.value = 'friend@example.com';
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  await expect(page.locator('#addr')).toHaveClass(/ok/);
+  await page.locator('#letter button.send').evaluate(b => b.click());
+  await expect.poll(() => body, { timeout: 15000 }).toContain('friend@example.com');
 });

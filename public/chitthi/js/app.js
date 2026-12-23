@@ -8,7 +8,7 @@
   const $ = s => document.querySelector(s);
   const reduce = false;   // the dove always does its job, even with reduced motion turned on
   const dove = $('#dove'), flip = $('#doveFlip'), box = $('#box');
-  const feed = $('.feed'), rwrap = $('#paper'), form = $('#letter'), msg = $('#msg'), addr = $('#addr'), addrText = $('#addrText');
+  const feed = $('.feed'), rwrap = $('#paper'), form = $('#letter'), msg = $('#msg'), addr = $('#addr'), from = $('#from');
   const printBtn = $('#getBtn'), sendBtn = form.querySelector('.send');
   const note = $('#note'), scroll = $('#scroll'), live = $('#live'), muteBtn = $('#mute');
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -268,7 +268,7 @@
     Sound.init();
     printBtn.classList.remove('on');
     await printLetter();
-    if (matchMedia('(pointer:fine)').matches) msg.focus({preventScroll:true});
+    if (matchMedia('(pointer:fine)').matches) (from.value.trim() ? msg : from).focus({preventScroll:true});
     if (!sendBtn.disabled) say("Write from the heart. I'll wait right here.", 3600);
     live.textContent = 'Your letter is ready. Write your message, then tear and send.';
   });
@@ -385,7 +385,7 @@
   }
   async function again(keepText){
     note.classList.remove('show');
-    if (!keepText){ msg.value = ''; }
+    if (!keepText){ msg.value = ''; from.value = ''; checkLetter(); }
     hush();
     resetReceipt();
     await arrive();
@@ -448,36 +448,35 @@
     return ph ? {phone:ph, label:ph} : null;
   }
   let hadContact = false;
+  // The reply address comes from the "From" line at the top; an email or phone written inside the letter still counts.
   function checkLetter(){
-    const t = msg.value, c = contactOf(t);
-    const body = (c ? t.replace(c.label, '') : t).replace(/\s+/g, ' ').trim();
+    const t = msg.value, typed = from.value.trim();
+    const c = contactOf(typed) || contactOf(t);
+    const body = (c && !contactOf(typed) ? t.replace(c.label, '') : t).replace(/\s+/g, ' ').trim();
     const ok = !!c && body.length >= 10;
     addr.classList.toggle('ok', !!c);
+    addr.classList.toggle('bad', !!typed && !c);
     addr.querySelector('.stampo').textContent = c ? '✓' : '?';
-    if (c){
-      addrText.textContent = 'Reply to ';
-      const b = document.createElement('b'); b.textContent = c.label;
-      addrText.append(b);
-    } else {
-      addrText.innerHTML = 'Add your <b>email or phone</b>';
-    }
     if (c && !hadContact && where !== 'away') say('Perfect! Now she knows where to write back.', 2600);
     hadContact = !!c;
     sendBtn.classList.toggle('wait', !ok);
-    return {ok, c, body};
+    return {ok, c, body, typed};
   }
+  from.addEventListener('input', checkLetter);
+  // Enter on the From line moves on to the letter instead of sending it
+  from.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing){ e.preventDefault(); msg.focus(); } });
   msg.addEventListener('input', checkLetter);
   // keep the scrolled text aligned to whole lines while typing
   msg.addEventListener('input', () => requestAnimationFrame(() => {
     const lh = parseFloat(getComputedStyle(msg).lineHeight) || 23;
     msg.scrollTop = Math.min(msg.scrollHeight - msg.clientHeight, Math.ceil(msg.scrollTop / lh - .01) * lh);
   }));
-  function nope(text){
+  function nope(text, field){
     form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake');
     addr.classList.remove('nudge'); void addr.offsetWidth; addr.classList.add('nudge');
     addr.scrollIntoView({block:'nearest', behavior:'smooth'});
     say(text, 4200);
-    msg.focus({preventScroll:true});
+    (field || msg).focus({preventScroll:true});
   }
 
   /* ---------------- send ---------------- */
@@ -493,9 +492,10 @@
     if (form.elements._honey.value) return;
     if (sendBtn.disabled) return;
     const text = msg.value.trim();
-    const {ok, c} = checkLetter();
+    const {ok, c, typed} = checkLetter();
     if (!text) return nope("An empty letter? Even I can't carry nothing! Write her a few words.");
-    if (!c) return nope('Wait! Where should she write back? Add your email or phone.');
+    if (!c && typed) return nope("Hmm, that doesn't look like an email or phone number. Check the From line at the top?", from);
+    if (!c) return nope('Wait! Where should she write back? Add your email or phone on the From line at the top.', from);
     if (!ok) return nope("A little more, please! Tell her what it's about.");
 
     Sound.init();
