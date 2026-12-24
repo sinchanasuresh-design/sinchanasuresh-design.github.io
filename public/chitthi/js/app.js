@@ -457,6 +457,8 @@
     addr.classList.toggle('ok', !!c);
     addr.classList.toggle('bad', !!typed && !c);
     addr.querySelector('.stampo').textContent = c ? '✓' : '?';
+    const tip = document.getElementById('addrText');
+    if (tip) tip.textContent = c ? 'got it, I\'ll write back here' : (typed ? 'not an email or phone yet' : 'so I can write back to you');
     if (c && !hadContact && where !== 'away') say('Perfect! Now she knows where to write back.', 2600);
     hadContact = !!c;
     sendBtn.classList.toggle('wait', !ok);

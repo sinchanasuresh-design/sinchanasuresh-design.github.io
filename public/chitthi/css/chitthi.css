@@ -294,3 +294,30 @@
 .addr.bad{border-color:#b3261e}
 .addr.bad .stampo{opacity:1}
 @media (pointer:coarse){ .addr input{font-size:16px} }
+
+/* ===== The "From" line, styled as the sender line of a letter =====
+   No box: it sits on a ruled line like the letter itself, in the same typewriter type,
+   with a small postage stamp on the right that gets stamped once the address is valid. */
+.sheet .addr{display:flex;flex-wrap:wrap;align-items:flex-end;gap:2px 10px;margin:12px 0 2px;padding:0;
+  border:0;background:none;font-size:inherit}
+.sheet .addr:focus-within{background:none}
+.sheet .addr .addr-l{order:1;flex:none;font:700 10.5px var(--font-type);letter-spacing:.2em;padding-bottom:6px;opacity:.85}
+.sheet .addr input{order:2;flex:1;min-width:0;padding:2px 0 5px;border:0;border-bottom:1px solid rgba(179,38,30,.28);
+  font:400 15px/23px var(--font-type);color:#2a211e;background:transparent;border-radius:0;outline:none;transition:border-color .2s}
+.sheet .addr input::placeholder{color:#2a211e;opacity:.38;font-style:italic}
+.sheet .addr input:focus{border-bottom:1.5px solid #b3261e;padding-bottom:4.5px}
+/* the stamp: a small perforated postage-stamp outline */
+.sheet .addr .stampo{order:3;flex:none;align-self:center;width:30px;height:34px;border-radius:2px;
+  border:1.5px dashed currentColor;display:grid;place-items:center;font:700 13px var(--font-type);
+  transform:rotate(6deg);opacity:.4;background:rgba(179,38,30,.04)}
+.sheet .addr.ok .stampo{opacity:1;border-style:solid;background:rgba(179,38,30,.1);transform:rotate(-8deg);
+  animation:thunk .45s cubic-bezier(.2,1.6,.4,1)}
+.sheet .addr.ok input{border-bottom-color:rgba(179,38,30,.55)}
+.sheet .addr.bad input{border-bottom:1.5px solid #b3261e;padding-bottom:4.5px}
+.sheet .addr.bad .stampo{opacity:1}
+/* the hint under the line, in the same small type as "Shift + Enter for a new line" */
+.addr-tip{order:4;flex-basis:100%;text-align:right;font:400 10px var(--font-type);letter-spacing:.04em;opacity:.55;margin-top:2px}
+.sheet .addr.bad .addr-tip{opacity:1}
+@media (pointer:coarse){ .sheet .addr input{font-size:16px;line-height:24px} .addr-tip{font-size:11px} }
+@media (max-width:380px){ .sheet .addr .addr-l{letter-spacing:.12em} }
+.sheet .addr .addr-tip{white-space:normal;overflow:visible;text-overflow:clip}
