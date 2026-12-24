@@ -42,22 +42,22 @@
   },
   {
     "keywords": ["process", "habits", "approach", "method", "methods", "working", "workflow"],
-    "answer": "Four habits. I learn the data model before the screens. I bring two options and a recommendation. Open questions go in as Figma comments between calls. And I fix known issues before presenting, so calls are spent on decisions.",
+    "answer": "Four habits. I learn the data model before the screens. When the answer isn't clear, I prototype two options and explain the trade-offs. Open questions go in as Figma comments between calls. And I fix known issues before presenting, so calls are spent on decisions.",
     "page": "home"
   },
   {
     "keywords": ["file", "share", "upload", "risk", "compliance", "bank", "banks", "portal", "kyc"],
-    "answer": "File Share merged three upload flows into one place, for a risk and compliance portal that banks used every day. I was the only designer, with no access to users. I kept the steps people already knew, moved them, and let the product decide what each step contains. It was approved and handed to development.",
+    "answer": "File Share merged three upload flows into one place, for a risk and compliance portal that banks used every day. I was the only designer, with no access to users. I kept the steps people already knew, moved them, and let the product decide what each step contains. It was approved, built by our developers, and is now live.",
     "page": "work-file-share"
   },
   {
     "keywords": ["wrong", "mistake", "mistakes", "twelve", "12", "review", "lesson", "lessons", "failed", "file", "share"],
-    "answer": "On File Share, I assumed one upload form with a file-type dropdown. That was wrong: the real model is a form that changes with the product, and there are six products. The client corrected me, and I fixed it by the next call. I also reviewed my own shipped screens and listed twelve things I'd fix, like a delete confirmation that didn't say how many files it would remove.",
+    "answer": "On File Share, I first modelled one upload form with a file-type dropdown. The real model is a form that changes with the product, and there are six products, so I rebuilt the model before going back to the screens. After handoff I audited my own design, and the first fix I'd make is the delete confirmation, which didn't say how many files it would remove.",
     "page": "work-file-share"
   },
   {
     "keywords": ["auction", "auctions", "bandwidth", "bid", "bids", "bidding", "timeline", "rejected", "client", "simple", "simpler"],
-    "answer": "I designed a full admin and bidder system for auctioning bandwidth delivery windows. My live timeline of bids was rejected as confusing, and a simpler card view shipped. The client was right about my execution: the chart had no legend, no clear axis and no zoom. But I still think a timeline is the right way to show bids that overlap in time.",
+    "answer": "I designed the full admin and bidder system for auctioning bandwidth delivery windows, and it's now live. The decision I'd defend: a composite bid is one rule that creates many binding bids, so the confirm step shows every one of them before the bidder commits. For the admin dashboard I proposed a live timeline of bids; the client chose a simpler card layout.",
     "page": "work-bandwidth-auction"
   },
   {
@@ -67,12 +67,12 @@
   },
   {
     "keywords": ["svastha", "health", "records", "asha", "karnataka", "rural", "patient", "elderly", "accessibility", "consent", "privacy"],
-    "answer": "Svastha is a privacy-first health records app I started myself. I spent time with ASHA health workers and clinic visitors in rural Karnataka, and found many people weren't using the app themselves; a health worker was using it for them. That shaped consent, privacy and safety, and an elderly-first accessibility mode.",
+    "answer": "Svastha is a self-initiated concept for a privacy-first health records app. It isn't released, but the research was real. I spent time with ASHA health workers and clinic visitors in rural Karnataka, and found many people weren't using the app themselves; a health worker was using it for them. That shaped consent, privacy and safety, and an elderly-first accessibility mode.",
     "page": "work-svastha"
   },
   {
     "keywords": ["hobbyme", "hobby", "courses", "workshop", "workshops", "consumer", "motivated"],
-    "answer": "HobbyMe is a self-initiated app for picking up a hobby: courses, live workshops and a community in one place. I designed it end to end in a six-week sprint, from research and jobs to be done through to high-fidelity screens, with community, achievements and reminders to keep people going.",
+    "answer": "HobbyMe is a self-initiated app for picking up a hobby: courses, live workshops and a community in one place. I designed it end to end in a six-week sprint, from interviews with six or seven people and jobs to be done through to high-fidelity screens, with community, achievements and reminders to keep people going.",
     "page": "work-hobbyme"
   },
   {

@@ -19,7 +19,7 @@ const ROWS: Record<'Requests' | 'Reports', Row[]> = {
     ['reputation-oct-summary.pdf', 'Reputation monitoring', 'Harbor Trust Bank', '21 Nov, 09:55', 'Delivered']
   ]
 };
-const TOTAL = { Requests: 19283, Reports: 8412 } as const;
+const TOTAL = { Requests: 20000, Reports: 8000 } as const;
 const PILL: Record<Row[4], string> = { Processing: 'wait', Received: 'ok', Delivered: 'ok', Draft: 'wait' };
 const n = (x: number) => x.toLocaleString('en-IN');
 

@@ -59,24 +59,24 @@
       "text": "I studied computer science, then spent six months as a software engineering intern before moving into design. So I read API responses and ask what data actually exists before I design screens that depend on it."
     },
     "answer:3": {
-      "file": "answer-3-46dd9a96b8.mp3",
-      "duration": 14.36,
-      "text": "Four habits. I learn the data model before the screens. I bring two options and a recommendation. Open questions go in as Figma comments between calls. And I fix known issues before presenting, so calls are spent on decisions."
+      "file": "answer-3-8ea7de7631.mp3",
+      "duration": 16.62,
+      "text": "Four habits. I learn the data model before the screens. When the answer isn't clear, I prototype two options and explain the trade-offs. Open questions go in as Figma comments between calls. And I fix known issues before presenting, so calls are spent on decisions."
     },
     "answer:4": {
-      "file": "answer-4-b0d45b6c2b.mp3",
-      "duration": 18.94,
-      "text": "File Share merged three upload flows into one place, for a risk and compliance portal that banks used every day. I was the only designer, with no access to users. I kept the steps people already knew, moved them, and let the product decide what each step contains. It was approved and handed to development."
+      "file": "answer-4-80794a7958.mp3",
+      "duration": 19.63,
+      "text": "File Share merged three upload flows into one place, for a risk and compliance portal that banks used every day. I was the only designer, with no access to users. I kept the steps people already knew, moved them, and let the product decide what each step contains. It was approved, built by our developers, and is now live."
     },
     "answer:5": {
-      "file": "answer-5-ac5840262b.mp3",
-      "duration": 21.89,
-      "text": "On File Share, I assumed one upload form with a file-type dropdown. That was wrong: the real model is a form that changes with the product, and there are six products. The client corrected me, and I fixed it by the next call. I also reviewed my own shipped screens and listed twelve things I'd fix, like a delete confirmation that didn't say how many files it would remove."
+      "file": "answer-5-0857be0753.mp3",
+      "duration": 21.16,
+      "text": "On File Share, I first modelled one upload form with a file-type dropdown. The real model is a form that changes with the product, and there are six products, so I rebuilt the model before going back to the screens. After handoff I audited my own design, and the first fix I'd make is the delete confirmation, which didn't say how many files it would remove."
     },
     "answer:6": {
-      "file": "answer-6-829aab3685.mp3",
-      "duration": 21.27,
-      "text": "I designed a full admin and bidder system for auctioning bandwidth delivery windows. My live timeline of bids was rejected as confusing, and a simpler card view shipped. The client was right about my execution: the chart had no legend, no clear axis and no zoom. But I still think a timeline is the right way to show bids that overlap in time."
+      "file": "answer-6-f5b8085cf7.mp3",
+      "duration": 21.57,
+      "text": "I designed the full admin and bidder system for auctioning bandwidth delivery windows, and it's now live. The decision I'd defend: a composite bid is one rule that creates many binding bids, so the confirm step shows every one of them before the bidder commits. For the admin dashboard I proposed a live timeline of bids; the client chose a simpler card layout."
     },
     "answer:7": {
       "file": "answer-7-ce0dea59aa.mp3",
@@ -84,14 +84,14 @@
       "text": "A composite bid is a rule: start here, repeat every so many minutes, this many times. Each repeat becomes its own binding bid. So the confirm step, my own idea, expands the rule into the actual sub-bids with their real times before anyone commits."
     },
     "answer:8": {
-      "file": "answer-8-743d346419.mp3",
-      "duration": 19.03,
-      "text": "Svastha is a privacy-first health records app I started myself. I spent time with ASHA health workers and clinic visitors in rural Karnataka, and found many people weren't using the app themselves; a health worker was using it for them. That shaped consent, privacy and safety, and an elderly-first accessibility mode."
+      "file": "answer-8-662a875db8.mp3",
+      "duration": 22.12,
+      "text": "Svastha is a self-initiated concept for a privacy-first health records app. It isn't released, but the research was real. I spent time with ASHA health workers and clinic visitors in rural Karnataka, and found many people weren't using the app themselves; a health worker was using it for them. That shaped consent, privacy and safety, and an elderly-first accessibility mode."
     },
     "answer:9": {
-      "file": "answer-9-efad0b79ab.mp3",
-      "duration": 17.3,
-      "text": "HobbyMe is a self-initiated app for picking up a hobby: courses, live workshops and a community in one place. I designed it end to end in a six-week sprint, from research and jobs to be done through to high-fidelity screens, with community, achievements and reminders to keep people going."
+      "file": "answer-9-81d3a78701.mp3",
+      "duration": 19.01,
+      "text": "HobbyMe is a self-initiated app for picking up a hobby: courses, live workshops and a community in one place. I designed it end to end in a six-week sprint, from interviews with six or seven people and jobs to be done through to high-fidelity screens, with community, achievements and reminders to keep people going."
     },
     "notCovered": {
       "file": "notcovered-28bccd6028.mp3",
@@ -104,19 +104,19 @@
       "text": "Hi, this is how I sound."
     },
     "tour:auction:0": {
-      "file": "tour-auction-0-b41011ae0d.mp3",
-      "duration": 4.18,
-      "text": "Next, a bandwidth auction. I designed both the admin and bidder sides."
+      "file": "tour-auction-0-a9fd06c7f1.mp3",
+      "duration": 4.65,
+      "text": "Next, a bandwidth auction, now live. I designed both the admin and bidder sides."
     },
     "tour:auction:1": {
-      "file": "tour-auction-1-807a20ff68.mp3",
-      "duration": 4.69,
-      "text": "The client found my live timeline of bids confusing, and asked for something simpler."
+      "file": "tour-auction-1-b0b23a989c.mp3",
+      "duration": 3.56,
+      "text": "A composite bid is one rule that creates many binding bids."
     },
     "tour:auction:2": {
-      "file": "tour-auction-2-1ba8886d5b.mp3",
-      "duration": 4.59,
-      "text": "Looking back, they were right about my execution, and probably wrong about the idea."
+      "file": "tour-auction-2-49cc06557d.mp3",
+      "duration": 3.65,
+      "text": "So before anyone commits, the confirm step shows every one of them."
     },
     "tour:file-share:0": {
       "file": "tour-file-share-0-c2d896bcf5.mp3",
@@ -144,9 +144,9 @@
       "text": "Getting started is easy. Keeping going is the hard part, so I designed reasons to come back."
     },
     "tour:how:0": {
-      "file": "tour-how-0-4eb9eee93e.mp3",
-      "duration": 10.22,
-      "text": "Being the only designer gave me four habits: data model before screens, two options and a recommendation, questions between calls, and fixing issues before presenting."
+      "file": "tour-how-0-6b5ebe6cbd.mp3",
+      "duration": 9.83,
+      "text": "Being the only designer gave me four habits: data model before screens, two options when it's unclear, questions between calls, and fixing issues before presenting."
     },
     "tour:intro:0": {
       "file": "tour-intro-0-05e0ffc1e5.mp3",

@@ -27,13 +27,13 @@ test('home: demo does not move on its own with reduced motion', async ({ browser
 test('file share: analyst view and paging', async ({ page }) => {
   await page.goto('/work/file-share/');
   await expect(page.locator('#fsTable tbody tr')).toHaveCount(5);
-  await expect(page.locator('#countLabel')).toHaveText(/Showing 1–15 of 19,283 requests/);
+  await expect(page.locator('#countLabel')).toHaveText(/Showing 1–15 of 20,000 requests/);
   await page.locator('#roleSeg button', { hasText: 'Analyst' }).click();
   await expect(page.locator('#fsTable tbody tr').first().getByRole('button', { name: 'Notify client' })).toBeVisible();
   await page.locator('#pgNext').click();
   await expect(page.locator('#countLabel')).toHaveText(/Showing 16–30/);
   await page.locator('#rtSeg button', { hasText: 'Reports' }).click();
-  await expect(page.locator('#countLabel')).toHaveText(/of 8,412 reports/);
+  await expect(page.locator('#countLabel')).toHaveText(/of 8,000 reports/);
 });
 
 test('auction: timelines, zoom, countdown and composite bids', async ({ page }) => {

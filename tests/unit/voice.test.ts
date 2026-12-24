@@ -14,7 +14,7 @@ describe('Ask anything', () => {
   it('answers the suggested questions', () => {
     expect(answerFor('What does she design?')).toMatch(/forms, tables, uploads/);
     expect(answerFor('Tell me about Svastha')).toMatch(/privacy-first health records/);
-    expect(answerFor('What did she get wrong on File Share?')).toMatch(/assumed one upload form/);
+    expect(answerFor('What did she get wrong on File Share?')).toMatch(/modelled one upload form/);
     expect(answerFor('What is she looking for?')).toMatch(/grow with a product/);
   });
   it('refuses to guess when the site does not say', () => {

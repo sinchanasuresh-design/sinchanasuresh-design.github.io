@@ -24,13 +24,13 @@ description: "Case study: a privacy-first health records app shaped by time with
         <span class="eyebrow mono">Case study 03 · Health &amp; accessibility · 4 min read</span>
         <h1 class="h1">The person holding the phone isn't always the patient.</h1>
       </div>
-      <p class="lead">Svastha is a privacy-first health records app for managing chronic conditions and family health data. I started it myself, and went to rural Karnataka to see who would really use it.</p>
+      <p class="lead">Svastha is a privacy-first health records app for managing chronic conditions and family health data. It is a self-initiated concept, not a released app. The research behind it is real: I went to rural Karnataka to see who would actually use it.</p>
     </div>
     <dl class="meta-grid">
-      <div><dt class="mono">Role</dt><dd>Self-initiated, end to end</dd></div>
+      <div><dt class="mono">Role</dt><dd>Self-initiated concept, end to end</dd></div>
       <div><dt class="mono">Research</dt><dd>Contextual inquiry</dd></div>
       <div><dt class="mono">Platform</dt><dd>Mobile, Material 3</dd></div>
-      <div><dt class="mono">Standard</dt><dd>WCAG 2.1 AA audit</dd></div>
+      <div><dt class="mono">Accessibility</dt><dd>WCAG 2.1 AA checks</dd></div>
     </dl>
     <div class="showcase" aria-label="Svastha screens">
       <img src="/assets/images/projects/svastha/qr.webp" alt="Digital health card QR code to show at hospitals" class="s2" loading="lazy" width="640" height="1337" decoding="async">
@@ -41,12 +41,13 @@ description: "Case study: a privacy-first health records app shaped by time with
   <div class="wrap cs-body">
     <nav class="toc" aria-label="On this page"></nav>
     <div>
+      <dl class="tldr" aria-label="Summary"><div><dt class="mono">Problem</dt><dd>People with chronic conditions keep years of health records, and in rural areas many rely on someone else to use the phone.</dd></div><div><dt class="mono">My role</dt><dd>Self-initiated concept, end to end: field research, information architecture, interaction design, design system and accessibility checks.</dd></div><div><dt class="mono">Approach</dt><dd>Contextual inquiry over four or five visits with ASHA workers near Ramanagara, then designing for assisted use: who entered data, consent, privacy and emergency access.</dd></div><div><dt class="mono">Outcome</dt><dd>A complete concept (not released) and a dual-mode design system. Next: test the assisted-use flows with the health worker and the patient together.</dd></div></dl>
       <section class="cs-sec" data-toc="Context">
         <div class="sec-label"><span class="mono">01</span><span class="mono" style="color:var(--ink-3)">Context</span></div>
         <h2 class="h2">Chronic illness means records that last years.</h2>
         <div class="prose">
-          <p>People managing a long-term condition collect prescriptions, test results and visit notes for years, often for several family members at once. Svastha keeps those records in one place, privately, and works offline where connectivity is unreliable.</p>
-          <p>I wanted to design it for the people who most need it, not just for confident smartphone users in cities. So before designing much, I went to look.</p>
+          <p>People managing a long-term condition collect prescriptions, test results and visit notes for years, often for several family members at once. Svastha is designed to keep those records in one place, privately, and to work offline where connectivity is unreliable.</p>
+          <p>I wanted it to work for the people who need it most, not only for confident smartphone users in cities, so research came before design.</p>
         </div>
       </section>
       <section class="cs-sec" data-toc="Research">
@@ -55,7 +56,6 @@ description: "Case study: a privacy-first health records app shaped by time with
         <div class="prose">
           <p>Over four or five visits to a village near Ramanagara in Karnataka, I spent time with four or five ASHA community health workers and with people visiting rural clinics, watching how health information actually moves between patients, families, workers and clinics.</p>
         </div>
-        <span class="hand hand-inline">the finding that changed the whole project</span>
         <blockquote class="pull">Many people weren't using the app themselves. A health worker was using it on their behalf.</blockquote>
         <div class="prose">
           <p>The person operating the screen and the person the data belongs to are often two different people. Assisted digital use is barely covered in the design literature I'd learned from, and it changes several of the hardest parts of a health product.</p>
@@ -133,10 +133,9 @@ description: "Case study: a privacy-first health records app shaped by time with
         <h2 class="h2">Accessibility in an Indian context.</h2>
         <div class="prose">
           <ul>
-            <li><strong>A WCAG 2.1 AA audit</strong> across colour contrast, touch target sizes and plain-language status indicators.</li>
-            <li><strong>Offline-access patterns and progressive disclosure,</strong> because low-end Android phones and patchy connectivity make performance an accessibility issue.</li>
-            <li><strong>A physical health card concept</strong> using NFC, for people who don't carry a smartphone.</li>
-            <li><strong>Exploratory dark mode screens</strong> alongside the two main modes.</li>
+            <li><strong>WCAG 2.1 AA checks</strong> with a Figma accessibility plugin, covering colour contrast and touch target sizes, plus plain-language status indicators.</li>
+            <li><strong>Designed offline-access patterns and progressive disclosure,</strong> because low-end Android phones and patchy connectivity make performance an accessibility issue.</li>
+            <li><strong>A physical health card with NFC,</strong> designed for people who don't carry a smartphone. Design only, not produced.</li>
           </ul>
           <p>Other things this opens up: Indic scripts across 22 official languages, and phones shared across a whole family.</p>
         </div>

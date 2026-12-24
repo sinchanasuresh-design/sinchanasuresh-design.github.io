@@ -4379,14 +4379,20 @@ html { scroll-padding-top: 80px; }
 }
 @media (max-width: 340px) {
   .nav .wrap {
-    padding-inline: 14px;
+    padding-inline: 12px;
   }
   .nav .nav-links a {
-    padding: 6px 5px;
-    font-size: 13.5px;
+    padding: 6px 4px;
+    font-size: 13px;
   }
   .nav .brand {
-    gap: 7px;
+    gap: 6px;
+    font-size: 14px;
+  }
+  /* the button looks smaller; its 44px tap area comes from the touch-target rule */
+  .nav .icon-btn {
+    width: 32px;
+    height: 32px;
   }
 }
 
@@ -4397,5 +4403,52 @@ html { scroll-padding-top: 80px; }
   select,
   textarea {
     font-size: 16px !important;
+  }
+}
+
+/* Case-study summary: problem, role, approach and outcome, readable in seconds */
+.tldr {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0 0 clamp(40px, 6vw, 72px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface, transparent);
+  overflow: hidden;
+}
+.tldr > div {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.tldr > div:nth-child(odd) {
+  border-right: 1px solid var(--line);
+}
+.tldr > div:nth-last-child(-n + 2) {
+  border-bottom: 0;
+}
+.tldr dt {
+  color: var(--ink-3);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.tldr dd {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .tldr {
+    grid-template-columns: 1fr;
+  }
+  .tldr > div:nth-child(odd) {
+    border-right: 0;
+  }
+  .tldr > div:nth-last-child(2) {
+    border-bottom: 1px solid var(--line);
   }
 }

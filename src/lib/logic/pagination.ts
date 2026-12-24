@@ -1,4 +1,4 @@
-/* Paging for the File Share table: "Showing 16–30 of 19,283". */
+/* Paging for the File Share table: "Showing 16–30 of 20,000". */
 export interface PageInfo {
   page: number;
   pages: number;

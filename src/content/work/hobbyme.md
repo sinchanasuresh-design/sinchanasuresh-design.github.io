@@ -29,7 +29,7 @@ description: "Case study: a self-initiated app for picking up a hobby, with cour
     <dl class="meta-grid">
       <div><dt class="mono">Role</dt><dd>Self-initiated, end to end</dd></div>
       <div><dt class="mono">Timeline</dt><dd>6-week sprint</dd></div>
-      <div><dt class="mono">Methods</dt><dd>Research, JTBD, user flows</dd></div>
+      <div><dt class="mono">Methods</dt><dd>Interviews, JTBD, user flows</dd></div>
       <div><dt class="mono">Platform</dt><dd>Mobile, desktop, marketing</dd></div>
     </dl>
     <div class="showcase" aria-label="HobbyMe screens">
@@ -41,12 +41,12 @@ description: "Case study: a self-initiated app for picking up a hobby, with cour
   <div class="wrap cs-body">
     <nav class="toc" aria-label="On this page"></nav>
     <div>
+      <dl class="tldr" aria-label="Summary"><div><dt class="mono">Problem</dt><dd>Learning a hobby means juggling courses, workshops and group chats, and keeping going after the first class.</dd></div><div><dt class="mono">My role</dt><dd>Self-initiated, end to end, in a six-week sprint: research, jobs to be done, flows, wireframes and high-fidelity design.</dd></div><div><dt class="mono">Approach</dt><dd>Interviews with six or seven people, then one app for courses, live workshops and community, with personalised onboarding and progress, badges and reminders to keep people learning.</dd></div><div><dt class="mono">Outcome</dt><dd>In timed sessions with friends, the redesigned onboarding took about 90 seconds against about 4 minutes for the first version.</dd></div></dl>
       <section class="cs-sec" data-toc="Context">
         <div class="sec-label"><span class="mono">01</span><span class="mono" style="color:var(--ink-3)">Context</span></div>
         <h2 class="h2">Courses, workshops and people, in one app.</h2>
         <div class="prose">
           <p>Learning a hobby usually means jumping between a video course, a local workshop and a group chat. HobbyMe brings these together: self-paced courses, online and offline workshops, and a community of people learning the same thing.</p>
-          <p>I set myself a different brief from my day job. Instead of dense enterprise workflows, this was a consumer product where the experience has to feel inviting from the first screen.</p>
         </div>
       </section>
       <section class="cs-sec" data-toc="Process">
@@ -59,6 +59,7 @@ description: "Case study: a self-initiated app for picking up a hobby, with cour
           <li><span class="mono">04</span><b>Wireframes</b><span>Structure before style.</span></li>
           <li><span class="mono">05</span><b>High-fidelity</b><span>Mobile, desktop and marketing layouts.</span></li>
         </ol>
+        <div class="prose" style="margin-top:28px"><p>I interviewed six or seven people, in person and online, who wanted to take up a hobby but weren't sure where to start or how to learn it. Their answers shaped the personas behind the design. The full personas are on <a href="https://www.behance.net/sinchana" target="_blank" rel="noopener">Behance</a>.</p></div>
       </section>
       <section class="cs-sec" data-toc="Getting started">
         <div class="sec-label"><span class="mono">03</span><span class="mono" style="color:var(--ink-3)">Getting started</span></div>

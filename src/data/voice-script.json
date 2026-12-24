@@ -16,7 +16,7 @@
       "title": "How I work",
       "page": "home",
       "lines": [
-        "Being the only designer gave me four habits: data model before screens, two options and a recommendation, questions between calls, and fixing issues before presenting."
+        "Being the only designer gave me four habits: data model before screens, two options when it's unclear, questions between calls, and fixing issues before presenting."
       ]
     },
     {
@@ -34,9 +34,9 @@
       "title": "Bandwidth auction",
       "page": "work-bandwidth-auction",
       "lines": [
-        "Next, a bandwidth auction. I designed both the admin and bidder sides.",
-        "The client found my live timeline of bids confusing, and asked for something simpler.",
-        "Looking back, they were right about my execution, and probably wrong about the idea."
+        "Next, a bandwidth auction, now live. I designed both the admin and bidder sides.",
+        "A composite bid is one rule that creates many binding bids.",
+        "So before anyone commits, the confirm step shows every one of them."
       ]
     },
     {
